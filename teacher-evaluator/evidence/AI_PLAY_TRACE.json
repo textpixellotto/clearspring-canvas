@@ -1,0 +1,2310 @@
+{
+  "scope": "actual desktop mouse playthrough on offline reference UI in clean Chrome; each recorded action is actual UI core action, not invented sequence",
+  "browser": "Chrome/159.0.8154.113",
+  "browser_evidence_sha256": "23fac6cb93060909e69e337c3f72923b6cfe92c473c6c4e7fa7bf0f117c548e7",
+  "source_core_sha256": "d8ac31439488f3f77f81533d2705c2f3edd7f9fed4500b3e75b92aa5489e14fe",
+  "actions": [
+    {
+      "type": "BUILD",
+      "slot": "P1",
+      "color": "B"
+    },
+    {
+      "type": "BUILD",
+      "slot": "P2",
+      "color": "A"
+    },
+    {
+      "type": "START_WAVE"
+    },
+    {
+      "type": "PAUSE"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "UPGRADE",
+      "slot": "P1"
+    },
+    {
+      "type": "START_WAVE"
+    },
+    {
+      "type": "PAUSE"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "UPGRADE",
+      "slot": "P2"
+    },
+    {
+      "type": "START_WAVE"
+    },
+    {
+      "type": "PAUSE"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    },
+    {
+      "type": "STEP"
+    }
+  ],
+  "final": {
+    "phase": "won",
+    "wave": 3,
+    "completedWaves": 3,
+    "globalTick": 34,
+    "localTick": 12,
+    "generated": 22,
+    "sorted": 22,
+    "leaked": 0,
+    "points": 16,
+    "clarity": 3,
+    "buildSpend": 8,
+    "upgradeSpend": 6,
+    "waveGenerated": 12,
+    "waveSorted": 12,
+    "waveLeaked": 0,
+    "stations": {
+      "P1": {
+        "slot": "P1",
+        "color": "B",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 35
+      },
+      "P2": {
+        "slot": "P2",
+        "color": "A",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 32
+      },
+      "P3": null
+    },
+    "active": [],
+    "events": [
+      {
+        "type": "build",
+        "wave": 0,
+        "globalTick": 0,
+        "localTick": 0,
+        "slot": "P1",
+        "color": "B",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 0,
+        "cost": 4,
+        "pointsAfter": 4
+      },
+      {
+        "type": "build",
+        "wave": 0,
+        "globalTick": 0,
+        "localTick": 0,
+        "slot": "P2",
+        "color": "A",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 0,
+        "cost": 4,
+        "pointsAfter": 0
+      },
+      {
+        "type": "waveStart",
+        "wave": 1,
+        "globalTick": 0,
+        "localTick": 0,
+        "planned": 4
+      },
+      {
+        "type": "spawn",
+        "wave": 1,
+        "globalTick": 0,
+        "localTick": 0,
+        "id": 1,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 0,
+        "x": 0
+      },
+      {
+        "type": "pause",
+        "wave": 1,
+        "globalTick": 0,
+        "localTick": 0
+      },
+      {
+        "type": "sort",
+        "wave": 1,
+        "globalTick": 1,
+        "localTick": 1,
+        "id": 1,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 0,
+        "x": 1,
+        "slot": "P1",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 3,
+        "pointsAfter": 1
+      },
+      {
+        "type": "spawn",
+        "wave": 1,
+        "globalTick": 4,
+        "localTick": 4,
+        "id": 2,
+        "color": "B",
+        "spawnLocal": 4,
+        "spawnTick": 4,
+        "x": 0
+      },
+      {
+        "type": "spawn",
+        "wave": 1,
+        "globalTick": 5,
+        "localTick": 5,
+        "id": 3,
+        "color": "A",
+        "spawnLocal": 5,
+        "spawnTick": 5,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 1,
+        "globalTick": 5,
+        "localTick": 5,
+        "id": 2,
+        "color": "B",
+        "spawnLocal": 4,
+        "spawnTick": 4,
+        "x": 1,
+        "slot": "P1",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 7,
+        "pointsAfter": 2
+      },
+      {
+        "type": "sort",
+        "wave": 1,
+        "globalTick": 6,
+        "localTick": 6,
+        "id": 3,
+        "color": "A",
+        "spawnLocal": 5,
+        "spawnTick": 5,
+        "x": 1,
+        "slot": "P2",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 8,
+        "pointsAfter": 3
+      },
+      {
+        "type": "spawn",
+        "wave": 1,
+        "globalTick": 9,
+        "localTick": 9,
+        "id": 4,
+        "color": "A",
+        "spawnLocal": 9,
+        "spawnTick": 9,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 1,
+        "globalTick": 10,
+        "localTick": 10,
+        "id": 4,
+        "color": "A",
+        "spawnLocal": 9,
+        "spawnTick": 9,
+        "x": 1,
+        "slot": "P2",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 12,
+        "pointsAfter": 4
+      },
+      {
+        "type": "waveEnd",
+        "wave": 1,
+        "globalTick": 10,
+        "localTick": 10,
+        "waveGenerated": 4,
+        "waveSorted": 4,
+        "waveLeaked": 0,
+        "points": 4,
+        "clarity": 3
+      },
+      {
+        "type": "upgrade",
+        "wave": 1,
+        "globalTick": 10,
+        "localTick": 10,
+        "slot": "P1",
+        "color": "B",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 7,
+        "cost": 3,
+        "pointsAfter": 1
+      },
+      {
+        "type": "waveStart",
+        "wave": 2,
+        "globalTick": 10,
+        "localTick": 0,
+        "planned": 6
+      },
+      {
+        "type": "spawn",
+        "wave": 2,
+        "globalTick": 10,
+        "localTick": 0,
+        "id": 5,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 10,
+        "x": 0
+      },
+      {
+        "type": "pause",
+        "wave": 2,
+        "globalTick": 10,
+        "localTick": 0
+      },
+      {
+        "type": "spawn",
+        "wave": 2,
+        "globalTick": 11,
+        "localTick": 1,
+        "id": 6,
+        "color": "B",
+        "spawnLocal": 1,
+        "spawnTick": 11,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 2,
+        "globalTick": 11,
+        "localTick": 1,
+        "id": 5,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 10,
+        "x": 1,
+        "slot": "P1",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 12,
+        "pointsAfter": 2
+      },
+      {
+        "type": "spawn",
+        "wave": 2,
+        "globalTick": 12,
+        "localTick": 2,
+        "id": 7,
+        "color": "B",
+        "spawnLocal": 2,
+        "spawnTick": 12,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 2,
+        "globalTick": 12,
+        "localTick": 2,
+        "id": 6,
+        "color": "B",
+        "spawnLocal": 1,
+        "spawnTick": 11,
+        "x": 1,
+        "slot": "P1",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 13,
+        "pointsAfter": 3
+      },
+      {
+        "type": "sort",
+        "wave": 2,
+        "globalTick": 13,
+        "localTick": 3,
+        "id": 7,
+        "color": "B",
+        "spawnLocal": 2,
+        "spawnTick": 12,
+        "x": 1,
+        "slot": "P1",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 14,
+        "pointsAfter": 4
+      },
+      {
+        "type": "spawn",
+        "wave": 2,
+        "globalTick": 17,
+        "localTick": 7,
+        "id": 8,
+        "color": "A",
+        "spawnLocal": 7,
+        "spawnTick": 17,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 2,
+        "globalTick": 18,
+        "localTick": 8,
+        "id": 8,
+        "color": "A",
+        "spawnLocal": 7,
+        "spawnTick": 17,
+        "x": 1,
+        "slot": "P2",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 20,
+        "pointsAfter": 5
+      },
+      {
+        "type": "spawn",
+        "wave": 2,
+        "globalTick": 19,
+        "localTick": 9,
+        "id": 9,
+        "color": "A",
+        "spawnLocal": 9,
+        "spawnTick": 19,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 2,
+        "globalTick": 20,
+        "localTick": 10,
+        "id": 9,
+        "color": "A",
+        "spawnLocal": 9,
+        "spawnTick": 19,
+        "x": 1,
+        "slot": "P2",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 22,
+        "pointsAfter": 6
+      },
+      {
+        "type": "spawn",
+        "wave": 2,
+        "globalTick": 21,
+        "localTick": 11,
+        "id": 10,
+        "color": "A",
+        "spawnLocal": 11,
+        "spawnTick": 21,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 2,
+        "globalTick": 22,
+        "localTick": 12,
+        "id": 10,
+        "color": "A",
+        "spawnLocal": 11,
+        "spawnTick": 21,
+        "x": 1,
+        "slot": "P2",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 24,
+        "pointsAfter": 7
+      },
+      {
+        "type": "waveEnd",
+        "wave": 2,
+        "globalTick": 22,
+        "localTick": 12,
+        "waveGenerated": 6,
+        "waveSorted": 6,
+        "waveLeaked": 0,
+        "points": 7,
+        "clarity": 3
+      },
+      {
+        "type": "upgrade",
+        "wave": 2,
+        "globalTick": 22,
+        "localTick": 12,
+        "slot": "P2",
+        "color": "A",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 24,
+        "cost": 3,
+        "pointsAfter": 4
+      },
+      {
+        "type": "waveStart",
+        "wave": 3,
+        "globalTick": 22,
+        "localTick": 0,
+        "planned": 12
+      },
+      {
+        "type": "pause",
+        "wave": 3,
+        "globalTick": 22,
+        "localTick": 0
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 25,
+        "localTick": 3,
+        "id": 11,
+        "color": "A",
+        "spawnLocal": 3,
+        "spawnTick": 25,
+        "x": 0
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 26,
+        "localTick": 4,
+        "id": 12,
+        "color": "A",
+        "spawnLocal": 4,
+        "spawnTick": 26,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 26,
+        "localTick": 4,
+        "id": 11,
+        "color": "A",
+        "spawnLocal": 3,
+        "spawnTick": 25,
+        "x": 1,
+        "slot": "P2",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 27,
+        "pointsAfter": 5
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 27,
+        "localTick": 5,
+        "id": 13,
+        "color": "A",
+        "spawnLocal": 5,
+        "spawnTick": 27,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 27,
+        "localTick": 5,
+        "id": 12,
+        "color": "A",
+        "spawnLocal": 4,
+        "spawnTick": 26,
+        "x": 1,
+        "slot": "P2",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 28,
+        "pointsAfter": 6
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 28,
+        "localTick": 6,
+        "id": 14,
+        "color": "A",
+        "spawnLocal": 6,
+        "spawnTick": 28,
+        "x": 0
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 28,
+        "localTick": 6,
+        "id": 15,
+        "color": "B",
+        "spawnLocal": 6,
+        "spawnTick": 28,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 28,
+        "localTick": 6,
+        "id": 13,
+        "color": "A",
+        "spawnLocal": 5,
+        "spawnTick": 27,
+        "x": 1,
+        "slot": "P2",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 29,
+        "pointsAfter": 7
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 29,
+        "localTick": 7,
+        "id": 16,
+        "color": "A",
+        "spawnLocal": 7,
+        "spawnTick": 29,
+        "x": 0
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 29,
+        "localTick": 7,
+        "id": 17,
+        "color": "B",
+        "spawnLocal": 7,
+        "spawnTick": 29,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 29,
+        "localTick": 7,
+        "id": 15,
+        "color": "B",
+        "spawnLocal": 6,
+        "spawnTick": 28,
+        "x": 1,
+        "slot": "P1",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 30,
+        "pointsAfter": 8
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 29,
+        "localTick": 7,
+        "id": 14,
+        "color": "A",
+        "spawnLocal": 6,
+        "spawnTick": 28,
+        "x": 1,
+        "slot": "P2",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 30,
+        "pointsAfter": 9
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 30,
+        "localTick": 8,
+        "id": 18,
+        "color": "A",
+        "spawnLocal": 8,
+        "spawnTick": 30,
+        "x": 0
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 30,
+        "localTick": 8,
+        "id": 19,
+        "color": "B",
+        "spawnLocal": 8,
+        "spawnTick": 30,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 30,
+        "localTick": 8,
+        "id": 17,
+        "color": "B",
+        "spawnLocal": 7,
+        "spawnTick": 29,
+        "x": 1,
+        "slot": "P1",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 31,
+        "pointsAfter": 10
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 30,
+        "localTick": 8,
+        "id": 16,
+        "color": "A",
+        "spawnLocal": 7,
+        "spawnTick": 29,
+        "x": 1,
+        "slot": "P2",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 31,
+        "pointsAfter": 11
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 31,
+        "localTick": 9,
+        "id": 20,
+        "color": "B",
+        "spawnLocal": 9,
+        "spawnTick": 31,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 31,
+        "localTick": 9,
+        "id": 19,
+        "color": "B",
+        "spawnLocal": 8,
+        "spawnTick": 30,
+        "x": 1,
+        "slot": "P1",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 32,
+        "pointsAfter": 12
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 31,
+        "localTick": 9,
+        "id": 18,
+        "color": "A",
+        "spawnLocal": 8,
+        "spawnTick": 30,
+        "x": 1,
+        "slot": "P2",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 32,
+        "pointsAfter": 13
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 32,
+        "localTick": 10,
+        "id": 21,
+        "color": "B",
+        "spawnLocal": 10,
+        "spawnTick": 32,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 32,
+        "localTick": 10,
+        "id": 20,
+        "color": "B",
+        "spawnLocal": 9,
+        "spawnTick": 31,
+        "x": 1,
+        "slot": "P1",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 33,
+        "pointsAfter": 14
+      },
+      {
+        "type": "spawn",
+        "wave": 3,
+        "globalTick": 33,
+        "localTick": 11,
+        "id": 22,
+        "color": "B",
+        "spawnLocal": 11,
+        "spawnTick": 33,
+        "x": 0
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 33,
+        "localTick": 11,
+        "id": 21,
+        "color": "B",
+        "spawnLocal": 10,
+        "spawnTick": 32,
+        "x": 1,
+        "slot": "P1",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 34,
+        "pointsAfter": 15
+      },
+      {
+        "type": "sort",
+        "wave": 3,
+        "globalTick": 34,
+        "localTick": 12,
+        "id": 22,
+        "color": "B",
+        "spawnLocal": 11,
+        "spawnTick": 33,
+        "x": 1,
+        "slot": "P1",
+        "level": 2,
+        "cooldown": 1,
+        "nextReady": 35,
+        "pointsAfter": 16
+      },
+      {
+        "type": "waveEnd",
+        "wave": 3,
+        "globalTick": 34,
+        "localTick": 12,
+        "waveGenerated": 12,
+        "waveSorted": 12,
+        "waveLeaked": 0,
+        "points": 16,
+        "clarity": 3
+      },
+      {
+        "type": "win",
+        "wave": 3,
+        "globalTick": 34,
+        "localTick": 12,
+        "generated": 22,
+        "sorted": 22,
+        "leaked": 0,
+        "points": 16,
+        "clarity": 3
+      }
+    ],
+    "outcome": "win"
+  },
+  "wave_checkpoints": [
+    {
+      "wave": 1,
+      "phase": "plan",
+      "globalTick": 10,
+      "localTick": 10,
+      "points": 4,
+      "sorted": 4,
+      "leaked": 0
+    },
+    {
+      "wave": 2,
+      "phase": "plan",
+      "globalTick": 22,
+      "localTick": 12,
+      "points": 7,
+      "sorted": 10,
+      "leaked": 0
+    },
+    {
+      "wave": 3,
+      "phase": "won",
+      "globalTick": 34,
+      "localTick": 12,
+      "points": 16,
+      "sorted": 22,
+      "leaked": 0
+    }
+  ],
+  "replay_verified_in_browser": true,
+  "selected_states": [
+    {
+      "action": "START+PAUSE",
+      "wave": 1,
+      "globalTick": 0,
+      "localTick": 0,
+      "phase": "paused",
+      "generated": 1,
+      "active": [
+        {
+          "id": 1,
+          "wave": 1,
+          "color": "B",
+          "spawnLocal": 0,
+          "spawnTick": 0,
+          "x": 0
+        }
+      ],
+      "sorted": 0,
+      "leaked": 0,
+      "points": 0,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 0
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 0
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 1,
+      "globalTick": 1,
+      "localTick": 1,
+      "phase": "paused",
+      "generated": 1,
+      "active": [],
+      "sorted": 1,
+      "leaked": 0,
+      "points": 1,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 3
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 0
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 1,
+      "globalTick": 2,
+      "localTick": 2,
+      "phase": "paused",
+      "generated": 1,
+      "active": [],
+      "sorted": 1,
+      "leaked": 0,
+      "points": 1,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 3
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 0
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 1,
+      "globalTick": 3,
+      "localTick": 3,
+      "phase": "paused",
+      "generated": 1,
+      "active": [],
+      "sorted": 1,
+      "leaked": 0,
+      "points": 1,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 3
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 0
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 1,
+      "globalTick": 4,
+      "localTick": 4,
+      "phase": "paused",
+      "generated": 2,
+      "active": [
+        {
+          "id": 2,
+          "wave": 1,
+          "color": "B",
+          "spawnLocal": 4,
+          "spawnTick": 4,
+          "x": 0
+        }
+      ],
+      "sorted": 1,
+      "leaked": 0,
+      "points": 1,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 3
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 0
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 1,
+      "globalTick": 5,
+      "localTick": 5,
+      "phase": "paused",
+      "generated": 3,
+      "active": [
+        {
+          "id": 3,
+          "wave": 1,
+          "color": "A",
+          "spawnLocal": 5,
+          "spawnTick": 5,
+          "x": 0
+        }
+      ],
+      "sorted": 2,
+      "leaked": 0,
+      "points": 2,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 7
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 0
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 1,
+      "globalTick": 6,
+      "localTick": 6,
+      "phase": "paused",
+      "generated": 3,
+      "active": [],
+      "sorted": 3,
+      "leaked": 0,
+      "points": 3,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 7
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 8
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 1,
+      "globalTick": 7,
+      "localTick": 7,
+      "phase": "paused",
+      "generated": 3,
+      "active": [],
+      "sorted": 3,
+      "leaked": 0,
+      "points": 3,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 7
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 8
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 1,
+      "globalTick": 8,
+      "localTick": 8,
+      "phase": "paused",
+      "generated": 3,
+      "active": [],
+      "sorted": 3,
+      "leaked": 0,
+      "points": 3,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 7
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 8
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 1,
+      "globalTick": 9,
+      "localTick": 9,
+      "phase": "paused",
+      "generated": 4,
+      "active": [
+        {
+          "id": 4,
+          "wave": 1,
+          "color": "A",
+          "spawnLocal": 9,
+          "spawnTick": 9,
+          "x": 0
+        }
+      ],
+      "sorted": 3,
+      "leaked": 0,
+      "points": 3,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 7
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 8
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 1,
+      "globalTick": 10,
+      "localTick": 10,
+      "phase": "plan",
+      "generated": 4,
+      "active": [],
+      "sorted": 4,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 7
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 12
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "UPGRADE",
+      "wave": 1,
+      "globalTick": 10,
+      "localTick": 10,
+      "phase": "plan",
+      "generated": 4,
+      "active": [],
+      "sorted": 4,
+      "leaked": 0,
+      "points": 1,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 7
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 12
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "START+PAUSE",
+      "wave": 2,
+      "globalTick": 10,
+      "localTick": 0,
+      "phase": "paused",
+      "generated": 5,
+      "active": [
+        {
+          "id": 5,
+          "wave": 2,
+          "color": "B",
+          "spawnLocal": 0,
+          "spawnTick": 10,
+          "x": 0
+        }
+      ],
+      "sorted": 4,
+      "leaked": 0,
+      "points": 1,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 7
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 12
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 11,
+      "localTick": 1,
+      "phase": "paused",
+      "generated": 6,
+      "active": [
+        {
+          "id": 6,
+          "wave": 2,
+          "color": "B",
+          "spawnLocal": 1,
+          "spawnTick": 11,
+          "x": 0
+        }
+      ],
+      "sorted": 5,
+      "leaked": 0,
+      "points": 2,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 12
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 12
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 12,
+      "localTick": 2,
+      "phase": "paused",
+      "generated": 7,
+      "active": [
+        {
+          "id": 7,
+          "wave": 2,
+          "color": "B",
+          "spawnLocal": 2,
+          "spawnTick": 12,
+          "x": 0
+        }
+      ],
+      "sorted": 6,
+      "leaked": 0,
+      "points": 3,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 13
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 12
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 13,
+      "localTick": 3,
+      "phase": "paused",
+      "generated": 7,
+      "active": [],
+      "sorted": 7,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 12
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 14,
+      "localTick": 4,
+      "phase": "paused",
+      "generated": 7,
+      "active": [],
+      "sorted": 7,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 12
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 15,
+      "localTick": 5,
+      "phase": "paused",
+      "generated": 7,
+      "active": [],
+      "sorted": 7,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 12
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 16,
+      "localTick": 6,
+      "phase": "paused",
+      "generated": 7,
+      "active": [],
+      "sorted": 7,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 12
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 17,
+      "localTick": 7,
+      "phase": "paused",
+      "generated": 8,
+      "active": [
+        {
+          "id": 8,
+          "wave": 2,
+          "color": "A",
+          "spawnLocal": 7,
+          "spawnTick": 17,
+          "x": 0
+        }
+      ],
+      "sorted": 7,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 12
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 18,
+      "localTick": 8,
+      "phase": "paused",
+      "generated": 8,
+      "active": [],
+      "sorted": 8,
+      "leaked": 0,
+      "points": 5,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 20
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 19,
+      "localTick": 9,
+      "phase": "paused",
+      "generated": 9,
+      "active": [
+        {
+          "id": 9,
+          "wave": 2,
+          "color": "A",
+          "spawnLocal": 9,
+          "spawnTick": 19,
+          "x": 0
+        }
+      ],
+      "sorted": 8,
+      "leaked": 0,
+      "points": 5,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 20
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 20,
+      "localTick": 10,
+      "phase": "paused",
+      "generated": 9,
+      "active": [],
+      "sorted": 9,
+      "leaked": 0,
+      "points": 6,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 22
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 21,
+      "localTick": 11,
+      "phase": "paused",
+      "generated": 10,
+      "active": [
+        {
+          "id": 10,
+          "wave": 2,
+          "color": "A",
+          "spawnLocal": 11,
+          "spawnTick": 21,
+          "x": 0
+        }
+      ],
+      "sorted": 9,
+      "leaked": 0,
+      "points": 6,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 22
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 2,
+      "globalTick": 22,
+      "localTick": 12,
+      "phase": "plan",
+      "generated": 10,
+      "active": [],
+      "sorted": 10,
+      "leaked": 0,
+      "points": 7,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 24
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "UPGRADE",
+      "wave": 2,
+      "globalTick": 22,
+      "localTick": 12,
+      "phase": "plan",
+      "generated": 10,
+      "active": [],
+      "sorted": 10,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 24
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "START+PAUSE",
+      "wave": 3,
+      "globalTick": 22,
+      "localTick": 0,
+      "phase": "paused",
+      "generated": 10,
+      "active": [],
+      "sorted": 10,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 24
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 23,
+      "localTick": 1,
+      "phase": "paused",
+      "generated": 10,
+      "active": [],
+      "sorted": 10,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 24
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 24,
+      "localTick": 2,
+      "phase": "paused",
+      "generated": 10,
+      "active": [],
+      "sorted": 10,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 24
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 25,
+      "localTick": 3,
+      "phase": "paused",
+      "generated": 11,
+      "active": [
+        {
+          "id": 11,
+          "wave": 3,
+          "color": "A",
+          "spawnLocal": 3,
+          "spawnTick": 25,
+          "x": 0
+        }
+      ],
+      "sorted": 10,
+      "leaked": 0,
+      "points": 4,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 24
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 26,
+      "localTick": 4,
+      "phase": "paused",
+      "generated": 12,
+      "active": [
+        {
+          "id": 12,
+          "wave": 3,
+          "color": "A",
+          "spawnLocal": 4,
+          "spawnTick": 26,
+          "x": 0
+        }
+      ],
+      "sorted": 11,
+      "leaked": 0,
+      "points": 5,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 27
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 27,
+      "localTick": 5,
+      "phase": "paused",
+      "generated": 13,
+      "active": [
+        {
+          "id": 13,
+          "wave": 3,
+          "color": "A",
+          "spawnLocal": 5,
+          "spawnTick": 27,
+          "x": 0
+        }
+      ],
+      "sorted": 12,
+      "leaked": 0,
+      "points": 6,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 28
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 28,
+      "localTick": 6,
+      "phase": "paused",
+      "generated": 15,
+      "active": [
+        {
+          "id": 14,
+          "wave": 3,
+          "color": "A",
+          "spawnLocal": 6,
+          "spawnTick": 28,
+          "x": 0
+        },
+        {
+          "id": 15,
+          "wave": 3,
+          "color": "B",
+          "spawnLocal": 6,
+          "spawnTick": 28,
+          "x": 0
+        }
+      ],
+      "sorted": 13,
+      "leaked": 0,
+      "points": 7,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 14
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 29
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 29,
+      "localTick": 7,
+      "phase": "paused",
+      "generated": 17,
+      "active": [
+        {
+          "id": 16,
+          "wave": 3,
+          "color": "A",
+          "spawnLocal": 7,
+          "spawnTick": 29,
+          "x": 0
+        },
+        {
+          "id": 17,
+          "wave": 3,
+          "color": "B",
+          "spawnLocal": 7,
+          "spawnTick": 29,
+          "x": 0
+        }
+      ],
+      "sorted": 15,
+      "leaked": 0,
+      "points": 9,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 30
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 30
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 30,
+      "localTick": 8,
+      "phase": "paused",
+      "generated": 19,
+      "active": [
+        {
+          "id": 18,
+          "wave": 3,
+          "color": "A",
+          "spawnLocal": 8,
+          "spawnTick": 30,
+          "x": 0
+        },
+        {
+          "id": 19,
+          "wave": 3,
+          "color": "B",
+          "spawnLocal": 8,
+          "spawnTick": 30,
+          "x": 0
+        }
+      ],
+      "sorted": 17,
+      "leaked": 0,
+      "points": 11,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 31
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 31
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 31,
+      "localTick": 9,
+      "phase": "paused",
+      "generated": 20,
+      "active": [
+        {
+          "id": 20,
+          "wave": 3,
+          "color": "B",
+          "spawnLocal": 9,
+          "spawnTick": 31,
+          "x": 0
+        }
+      ],
+      "sorted": 19,
+      "leaked": 0,
+      "points": 13,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 32
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 32
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 32,
+      "localTick": 10,
+      "phase": "paused",
+      "generated": 21,
+      "active": [
+        {
+          "id": 21,
+          "wave": 3,
+          "color": "B",
+          "spawnLocal": 10,
+          "spawnTick": 32,
+          "x": 0
+        }
+      ],
+      "sorted": 20,
+      "leaked": 0,
+      "points": 14,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 33
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 32
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 33,
+      "localTick": 11,
+      "phase": "paused",
+      "generated": 22,
+      "active": [
+        {
+          "id": 22,
+          "wave": 3,
+          "color": "B",
+          "spawnLocal": 11,
+          "spawnTick": 33,
+          "x": 0
+        }
+      ],
+      "sorted": 21,
+      "leaked": 0,
+      "points": 15,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 34
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 32
+        },
+        "P3": null
+      }
+    },
+    {
+      "action": "STEP",
+      "wave": 3,
+      "globalTick": 34,
+      "localTick": 12,
+      "phase": "won",
+      "generated": 22,
+      "active": [],
+      "sorted": 22,
+      "leaked": 0,
+      "points": 16,
+      "clarity": 3,
+      "stations": {
+        "P1": {
+          "slot": "P1",
+          "color": "B",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 35
+        },
+        "P2": {
+          "slot": "P2",
+          "color": "A",
+          "level": 2,
+          "cooldown": 1,
+          "nextReady": 32
+        },
+        "P3": null
+      }
+    }
+  ]
+}

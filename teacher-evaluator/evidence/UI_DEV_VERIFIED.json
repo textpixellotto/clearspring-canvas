@@ -1,0 +1,1239 @@
+{
+  "status": "PASS",
+  "scope": "Real Chrome CDP click/keyboard, headless viewport and touch emulation, target offline local file; no actual physical mobile device.",
+  "browser": "Chrome/159.0.8154.113",
+  "node": "v24.24.0",
+  "os": "Windows 11 Home China",
+  "script_sha256": "fef4a1966113cc16164b49fa4982fb23fdc8866345b55ba819be6626292b7785",
+  "files": {
+    "index.html": "c52327fb7bff69590bd64d718b34ab148c9c183c4093d7420d6f4e920b935963",
+    "style.css": "32dddd3fc4b31d638196a54eacdc50d18eacc26f93ffb041a79c730cbfbe8124",
+    "ui.js": "a8ba9c1d63dad8ec9834756ffc9ce09d919b4087adae64083270f7c7e48d4662",
+    "core.js": "d8ac31439488f3f77f81533d2705c2f3edd7f9fed4500b3e75b92aa5489e14fe"
+  },
+  "total": 13,
+  "results": [
+    {
+      "id": "UI01-desktop-local-view",
+      "pass": true,
+      "actual": {
+        "viewport": [
+          1366,
+          900
+        ],
+        "canvas": [
+          722,
+          365
+        ],
+        "shot": {
+          "file": "01-initial-desktop.png",
+          "sha256": "5019db583937d20c16345a1be0a5556dad31dd2345163958f5d6f81b6997aa32"
+        }
+      }
+    },
+    {
+      "id": "UI02-canvas-mouse-key-equivalent-build",
+      "pass": true,
+      "actual": {
+        "points": 0,
+        "stations": {
+          "P1": {
+            "slot": "P1",
+            "color": "B",
+            "level": 1,
+            "cooldown": 2,
+            "nextReady": 0
+          },
+          "P2": {
+            "slot": "P2",
+            "color": "A",
+            "level": 1,
+            "cooldown": 2,
+            "nextReady": 0
+          },
+          "P3": null
+        },
+        "shot": {
+          "file": "02-planning-built.png",
+          "sha256": "7c65e0b8a0730a04718bc5f38ae789cd6fdf2a41a48d05a896e7ed18fada3404"
+        }
+      }
+    },
+    {
+      "id": "UI03-bad-build-upgrade-atomic",
+      "pass": true,
+      "actual": {
+        "acceptedStateUnchanged": true,
+        "notice": "点数不足。 [INSUFFICIENT_POINTS]",
+        "shot": {
+          "file": "03-rejected-action.png",
+          "sha256": "d6b899c24f24f07b7dcf8c0a99823d358a3c9235e30e057c730258068e8e729b"
+        }
+      }
+    },
+    {
+      "id": "UI04-start-pause-and-real-native-space-on-tick",
+      "pass": true,
+      "actual": {
+        "actual": {
+          "type": "sort",
+          "wave": 1,
+          "globalTick": 1,
+          "localTick": 1,
+          "id": 1,
+          "color": "B",
+          "spawnLocal": 0,
+          "spawnTick": 0,
+          "x": 1,
+          "slot": "P1",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 3,
+          "pointsAfter": 1
+        },
+        "shot": {
+          "file": "04-paused-step.png",
+          "sha256": "323531f5f95bfad902564a4b871c820ab5f615ae6bb2729b1979723d92d7a70f"
+        }
+      }
+    },
+    {
+      "id": "UI05-wave1-exact-times",
+      "pass": true,
+      "actual": {
+        "points": 4,
+        "sortedEvents": [
+          {
+            "type": "sort",
+            "wave": 1,
+            "globalTick": 1,
+            "localTick": 1,
+            "id": 1,
+            "color": "B",
+            "spawnLocal": 0,
+            "spawnTick": 0,
+            "x": 1,
+            "slot": "P1",
+            "level": 1,
+            "cooldown": 2,
+            "nextReady": 3,
+            "pointsAfter": 1
+          },
+          {
+            "type": "sort",
+            "wave": 1,
+            "globalTick": 5,
+            "localTick": 5,
+            "id": 2,
+            "color": "B",
+            "spawnLocal": 4,
+            "spawnTick": 4,
+            "x": 1,
+            "slot": "P1",
+            "level": 1,
+            "cooldown": 2,
+            "nextReady": 7,
+            "pointsAfter": 2
+          },
+          {
+            "type": "sort",
+            "wave": 1,
+            "globalTick": 6,
+            "localTick": 6,
+            "id": 3,
+            "color": "A",
+            "spawnLocal": 5,
+            "spawnTick": 5,
+            "x": 1,
+            "slot": "P2",
+            "level": 1,
+            "cooldown": 2,
+            "nextReady": 8,
+            "pointsAfter": 3
+          },
+          {
+            "type": "sort",
+            "wave": 1,
+            "globalTick": 10,
+            "localTick": 10,
+            "id": 4,
+            "color": "A",
+            "spawnLocal": 9,
+            "spawnTick": 9,
+            "x": 1,
+            "slot": "P2",
+            "level": 1,
+            "cooldown": 2,
+            "nextReady": 12,
+            "pointsAfter": 4
+          }
+        ],
+        "shot": {
+          "file": "05-wave-one.png",
+          "sha256": "482c35fdab2d7cdcdcec05f77b4d035a7329318b49fa7fbd78880415d878b7b2"
+        }
+      }
+    },
+    {
+      "id": "UI06-upgrade-B-wave2-exact",
+      "pass": true,
+      "actual": {
+        "points": 7,
+        "shot": {
+          "file": "06-wave-two.png",
+          "sha256": "ff440ecce7f2d012a0bc5daf52164583c04d66d5151a2a3a19cb6d9eb82caed9"
+        }
+      }
+    },
+    {
+      "id": "UI07-upgrade-A-full-win",
+      "pass": true,
+      "actual": {
+        "state": {
+          "phase": "won",
+          "wave": 3,
+          "completedWaves": 3,
+          "globalTick": 34,
+          "localTick": 12,
+          "generated": 22,
+          "sorted": 22,
+          "leaked": 0,
+          "points": 16,
+          "clarity": 3,
+          "buildSpend": 8,
+          "upgradeSpend": 6,
+          "waveGenerated": 12,
+          "waveSorted": 12,
+          "waveLeaked": 0,
+          "stations": {
+            "P1": {
+              "slot": "P1",
+              "color": "B",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 35
+            },
+            "P2": {
+              "slot": "P2",
+              "color": "A",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 32
+            },
+            "P3": null
+          },
+          "active": [],
+          "events": [
+            {
+              "type": "build",
+              "wave": 0,
+              "globalTick": 0,
+              "localTick": 0,
+              "slot": "P1",
+              "color": "B",
+              "level": 1,
+              "cooldown": 2,
+              "nextReady": 0,
+              "cost": 4,
+              "pointsAfter": 4
+            },
+            {
+              "type": "build",
+              "wave": 0,
+              "globalTick": 0,
+              "localTick": 0,
+              "slot": "P2",
+              "color": "A",
+              "level": 1,
+              "cooldown": 2,
+              "nextReady": 0,
+              "cost": 4,
+              "pointsAfter": 0
+            },
+            {
+              "type": "waveStart",
+              "wave": 1,
+              "globalTick": 0,
+              "localTick": 0,
+              "planned": 4
+            },
+            {
+              "type": "spawn",
+              "wave": 1,
+              "globalTick": 0,
+              "localTick": 0,
+              "id": 1,
+              "color": "B",
+              "spawnLocal": 0,
+              "spawnTick": 0,
+              "x": 0
+            },
+            {
+              "type": "pause",
+              "wave": 1,
+              "globalTick": 0,
+              "localTick": 0
+            },
+            {
+              "type": "sort",
+              "wave": 1,
+              "globalTick": 1,
+              "localTick": 1,
+              "id": 1,
+              "color": "B",
+              "spawnLocal": 0,
+              "spawnTick": 0,
+              "x": 1,
+              "slot": "P1",
+              "level": 1,
+              "cooldown": 2,
+              "nextReady": 3,
+              "pointsAfter": 1
+            },
+            {
+              "type": "spawn",
+              "wave": 1,
+              "globalTick": 4,
+              "localTick": 4,
+              "id": 2,
+              "color": "B",
+              "spawnLocal": 4,
+              "spawnTick": 4,
+              "x": 0
+            },
+            {
+              "type": "spawn",
+              "wave": 1,
+              "globalTick": 5,
+              "localTick": 5,
+              "id": 3,
+              "color": "A",
+              "spawnLocal": 5,
+              "spawnTick": 5,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 1,
+              "globalTick": 5,
+              "localTick": 5,
+              "id": 2,
+              "color": "B",
+              "spawnLocal": 4,
+              "spawnTick": 4,
+              "x": 1,
+              "slot": "P1",
+              "level": 1,
+              "cooldown": 2,
+              "nextReady": 7,
+              "pointsAfter": 2
+            },
+            {
+              "type": "sort",
+              "wave": 1,
+              "globalTick": 6,
+              "localTick": 6,
+              "id": 3,
+              "color": "A",
+              "spawnLocal": 5,
+              "spawnTick": 5,
+              "x": 1,
+              "slot": "P2",
+              "level": 1,
+              "cooldown": 2,
+              "nextReady": 8,
+              "pointsAfter": 3
+            },
+            {
+              "type": "spawn",
+              "wave": 1,
+              "globalTick": 9,
+              "localTick": 9,
+              "id": 4,
+              "color": "A",
+              "spawnLocal": 9,
+              "spawnTick": 9,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 1,
+              "globalTick": 10,
+              "localTick": 10,
+              "id": 4,
+              "color": "A",
+              "spawnLocal": 9,
+              "spawnTick": 9,
+              "x": 1,
+              "slot": "P2",
+              "level": 1,
+              "cooldown": 2,
+              "nextReady": 12,
+              "pointsAfter": 4
+            },
+            {
+              "type": "waveEnd",
+              "wave": 1,
+              "globalTick": 10,
+              "localTick": 10,
+              "waveGenerated": 4,
+              "waveSorted": 4,
+              "waveLeaked": 0,
+              "points": 4,
+              "clarity": 3
+            },
+            {
+              "type": "upgrade",
+              "wave": 1,
+              "globalTick": 10,
+              "localTick": 10,
+              "slot": "P1",
+              "color": "B",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 7,
+              "cost": 3,
+              "pointsAfter": 1
+            },
+            {
+              "type": "waveStart",
+              "wave": 2,
+              "globalTick": 10,
+              "localTick": 0,
+              "planned": 6
+            },
+            {
+              "type": "spawn",
+              "wave": 2,
+              "globalTick": 10,
+              "localTick": 0,
+              "id": 5,
+              "color": "B",
+              "spawnLocal": 0,
+              "spawnTick": 10,
+              "x": 0
+            },
+            {
+              "type": "pause",
+              "wave": 2,
+              "globalTick": 10,
+              "localTick": 0
+            },
+            {
+              "type": "spawn",
+              "wave": 2,
+              "globalTick": 11,
+              "localTick": 1,
+              "id": 6,
+              "color": "B",
+              "spawnLocal": 1,
+              "spawnTick": 11,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 2,
+              "globalTick": 11,
+              "localTick": 1,
+              "id": 5,
+              "color": "B",
+              "spawnLocal": 0,
+              "spawnTick": 10,
+              "x": 1,
+              "slot": "P1",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 12,
+              "pointsAfter": 2
+            },
+            {
+              "type": "spawn",
+              "wave": 2,
+              "globalTick": 12,
+              "localTick": 2,
+              "id": 7,
+              "color": "B",
+              "spawnLocal": 2,
+              "spawnTick": 12,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 2,
+              "globalTick": 12,
+              "localTick": 2,
+              "id": 6,
+              "color": "B",
+              "spawnLocal": 1,
+              "spawnTick": 11,
+              "x": 1,
+              "slot": "P1",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 13,
+              "pointsAfter": 3
+            },
+            {
+              "type": "sort",
+              "wave": 2,
+              "globalTick": 13,
+              "localTick": 3,
+              "id": 7,
+              "color": "B",
+              "spawnLocal": 2,
+              "spawnTick": 12,
+              "x": 1,
+              "slot": "P1",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 14,
+              "pointsAfter": 4
+            },
+            {
+              "type": "spawn",
+              "wave": 2,
+              "globalTick": 17,
+              "localTick": 7,
+              "id": 8,
+              "color": "A",
+              "spawnLocal": 7,
+              "spawnTick": 17,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 2,
+              "globalTick": 18,
+              "localTick": 8,
+              "id": 8,
+              "color": "A",
+              "spawnLocal": 7,
+              "spawnTick": 17,
+              "x": 1,
+              "slot": "P2",
+              "level": 1,
+              "cooldown": 2,
+              "nextReady": 20,
+              "pointsAfter": 5
+            },
+            {
+              "type": "spawn",
+              "wave": 2,
+              "globalTick": 19,
+              "localTick": 9,
+              "id": 9,
+              "color": "A",
+              "spawnLocal": 9,
+              "spawnTick": 19,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 2,
+              "globalTick": 20,
+              "localTick": 10,
+              "id": 9,
+              "color": "A",
+              "spawnLocal": 9,
+              "spawnTick": 19,
+              "x": 1,
+              "slot": "P2",
+              "level": 1,
+              "cooldown": 2,
+              "nextReady": 22,
+              "pointsAfter": 6
+            },
+            {
+              "type": "spawn",
+              "wave": 2,
+              "globalTick": 21,
+              "localTick": 11,
+              "id": 10,
+              "color": "A",
+              "spawnLocal": 11,
+              "spawnTick": 21,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 2,
+              "globalTick": 22,
+              "localTick": 12,
+              "id": 10,
+              "color": "A",
+              "spawnLocal": 11,
+              "spawnTick": 21,
+              "x": 1,
+              "slot": "P2",
+              "level": 1,
+              "cooldown": 2,
+              "nextReady": 24,
+              "pointsAfter": 7
+            },
+            {
+              "type": "waveEnd",
+              "wave": 2,
+              "globalTick": 22,
+              "localTick": 12,
+              "waveGenerated": 6,
+              "waveSorted": 6,
+              "waveLeaked": 0,
+              "points": 7,
+              "clarity": 3
+            },
+            {
+              "type": "upgrade",
+              "wave": 2,
+              "globalTick": 22,
+              "localTick": 12,
+              "slot": "P2",
+              "color": "A",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 24,
+              "cost": 3,
+              "pointsAfter": 4
+            },
+            {
+              "type": "waveStart",
+              "wave": 3,
+              "globalTick": 22,
+              "localTick": 0,
+              "planned": 12
+            },
+            {
+              "type": "pause",
+              "wave": 3,
+              "globalTick": 22,
+              "localTick": 0
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 25,
+              "localTick": 3,
+              "id": 11,
+              "color": "A",
+              "spawnLocal": 3,
+              "spawnTick": 25,
+              "x": 0
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 26,
+              "localTick": 4,
+              "id": 12,
+              "color": "A",
+              "spawnLocal": 4,
+              "spawnTick": 26,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 26,
+              "localTick": 4,
+              "id": 11,
+              "color": "A",
+              "spawnLocal": 3,
+              "spawnTick": 25,
+              "x": 1,
+              "slot": "P2",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 27,
+              "pointsAfter": 5
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 27,
+              "localTick": 5,
+              "id": 13,
+              "color": "A",
+              "spawnLocal": 5,
+              "spawnTick": 27,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 27,
+              "localTick": 5,
+              "id": 12,
+              "color": "A",
+              "spawnLocal": 4,
+              "spawnTick": 26,
+              "x": 1,
+              "slot": "P2",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 28,
+              "pointsAfter": 6
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 28,
+              "localTick": 6,
+              "id": 14,
+              "color": "A",
+              "spawnLocal": 6,
+              "spawnTick": 28,
+              "x": 0
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 28,
+              "localTick": 6,
+              "id": 15,
+              "color": "B",
+              "spawnLocal": 6,
+              "spawnTick": 28,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 28,
+              "localTick": 6,
+              "id": 13,
+              "color": "A",
+              "spawnLocal": 5,
+              "spawnTick": 27,
+              "x": 1,
+              "slot": "P2",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 29,
+              "pointsAfter": 7
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 29,
+              "localTick": 7,
+              "id": 16,
+              "color": "A",
+              "spawnLocal": 7,
+              "spawnTick": 29,
+              "x": 0
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 29,
+              "localTick": 7,
+              "id": 17,
+              "color": "B",
+              "spawnLocal": 7,
+              "spawnTick": 29,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 29,
+              "localTick": 7,
+              "id": 15,
+              "color": "B",
+              "spawnLocal": 6,
+              "spawnTick": 28,
+              "x": 1,
+              "slot": "P1",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 30,
+              "pointsAfter": 8
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 29,
+              "localTick": 7,
+              "id": 14,
+              "color": "A",
+              "spawnLocal": 6,
+              "spawnTick": 28,
+              "x": 1,
+              "slot": "P2",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 30,
+              "pointsAfter": 9
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 30,
+              "localTick": 8,
+              "id": 18,
+              "color": "A",
+              "spawnLocal": 8,
+              "spawnTick": 30,
+              "x": 0
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 30,
+              "localTick": 8,
+              "id": 19,
+              "color": "B",
+              "spawnLocal": 8,
+              "spawnTick": 30,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 30,
+              "localTick": 8,
+              "id": 17,
+              "color": "B",
+              "spawnLocal": 7,
+              "spawnTick": 29,
+              "x": 1,
+              "slot": "P1",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 31,
+              "pointsAfter": 10
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 30,
+              "localTick": 8,
+              "id": 16,
+              "color": "A",
+              "spawnLocal": 7,
+              "spawnTick": 29,
+              "x": 1,
+              "slot": "P2",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 31,
+              "pointsAfter": 11
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 31,
+              "localTick": 9,
+              "id": 20,
+              "color": "B",
+              "spawnLocal": 9,
+              "spawnTick": 31,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 31,
+              "localTick": 9,
+              "id": 19,
+              "color": "B",
+              "spawnLocal": 8,
+              "spawnTick": 30,
+              "x": 1,
+              "slot": "P1",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 32,
+              "pointsAfter": 12
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 31,
+              "localTick": 9,
+              "id": 18,
+              "color": "A",
+              "spawnLocal": 8,
+              "spawnTick": 30,
+              "x": 1,
+              "slot": "P2",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 32,
+              "pointsAfter": 13
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 32,
+              "localTick": 10,
+              "id": 21,
+              "color": "B",
+              "spawnLocal": 10,
+              "spawnTick": 32,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 32,
+              "localTick": 10,
+              "id": 20,
+              "color": "B",
+              "spawnLocal": 9,
+              "spawnTick": 31,
+              "x": 1,
+              "slot": "P1",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 33,
+              "pointsAfter": 14
+            },
+            {
+              "type": "spawn",
+              "wave": 3,
+              "globalTick": 33,
+              "localTick": 11,
+              "id": 22,
+              "color": "B",
+              "spawnLocal": 11,
+              "spawnTick": 33,
+              "x": 0
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 33,
+              "localTick": 11,
+              "id": 21,
+              "color": "B",
+              "spawnLocal": 10,
+              "spawnTick": 32,
+              "x": 1,
+              "slot": "P1",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 34,
+              "pointsAfter": 15
+            },
+            {
+              "type": "sort",
+              "wave": 3,
+              "globalTick": 34,
+              "localTick": 12,
+              "id": 22,
+              "color": "B",
+              "spawnLocal": 11,
+              "spawnTick": 33,
+              "x": 1,
+              "slot": "P1",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 35,
+              "pointsAfter": 16
+            },
+            {
+              "type": "waveEnd",
+              "wave": 3,
+              "globalTick": 34,
+              "localTick": 12,
+              "waveGenerated": 12,
+              "waveSorted": 12,
+              "waveLeaked": 0,
+              "points": 16,
+              "clarity": 3
+            },
+            {
+              "type": "win",
+              "wave": 3,
+              "globalTick": 34,
+              "localTick": 12,
+              "generated": 22,
+              "sorted": 22,
+              "leaked": 0,
+              "points": 16,
+              "clarity": 3
+            }
+          ],
+          "outcome": "win"
+        },
+        "shot": {
+          "file": "07-final-win.png",
+          "sha256": "dd20676ec312f4479c33d8c50c412f427978fa3e75883fb42969e0bc3b55db6b"
+        }
+      }
+    },
+    {
+      "id": "UI08-replay-session-terminal-lock",
+      "pass": true,
+      "actual": {
+        "actionCount": 47,
+        "exactStateReplay": true,
+        "shot": {
+          "file": "08-replay.png",
+          "sha256": "893877417e76074522efbe81977f675a1d5decc4b61bc57e9d5e3beabb169297"
+        }
+      }
+    },
+    {
+      "id": "UI09-reset-and-failure-terminal",
+      "pass": true,
+      "actual": {
+        "loss": {
+          "phase": "lost",
+          "wave": 1,
+          "completedWaves": 0,
+          "globalTick": 9,
+          "localTick": 9,
+          "generated": 3,
+          "sorted": 0,
+          "leaked": 3,
+          "points": 8,
+          "clarity": 0,
+          "buildSpend": 0,
+          "upgradeSpend": 0,
+          "waveGenerated": 3,
+          "waveSorted": 0,
+          "waveLeaked": 3,
+          "stations": {
+            "P1": null,
+            "P2": null,
+            "P3": null
+          },
+          "active": [],
+          "events": [
+            {
+              "type": "waveStart",
+              "wave": 1,
+              "globalTick": 0,
+              "localTick": 0,
+              "planned": 4
+            },
+            {
+              "type": "spawn",
+              "wave": 1,
+              "globalTick": 0,
+              "localTick": 0,
+              "id": 1,
+              "color": "B",
+              "spawnLocal": 0,
+              "spawnTick": 0,
+              "x": 0
+            },
+            {
+              "type": "pause",
+              "wave": 1,
+              "globalTick": 0,
+              "localTick": 0
+            },
+            {
+              "type": "leak",
+              "wave": 1,
+              "globalTick": 4,
+              "localTick": 4,
+              "id": 1,
+              "color": "B",
+              "spawnLocal": 0,
+              "spawnTick": 0,
+              "x": 4,
+              "clarityAfter": 2
+            },
+            {
+              "type": "spawn",
+              "wave": 1,
+              "globalTick": 4,
+              "localTick": 4,
+              "id": 2,
+              "color": "B",
+              "spawnLocal": 4,
+              "spawnTick": 4,
+              "x": 0
+            },
+            {
+              "type": "spawn",
+              "wave": 1,
+              "globalTick": 5,
+              "localTick": 5,
+              "id": 3,
+              "color": "A",
+              "spawnLocal": 5,
+              "spawnTick": 5,
+              "x": 0
+            },
+            {
+              "type": "leak",
+              "wave": 1,
+              "globalTick": 8,
+              "localTick": 8,
+              "id": 2,
+              "color": "B",
+              "spawnLocal": 4,
+              "spawnTick": 4,
+              "x": 4,
+              "clarityAfter": 1
+            },
+            {
+              "type": "leak",
+              "wave": 1,
+              "globalTick": 9,
+              "localTick": 9,
+              "id": 3,
+              "color": "A",
+              "spawnLocal": 5,
+              "spawnTick": 5,
+              "x": 4,
+              "clarityAfter": 0
+            },
+            {
+              "type": "loss",
+              "wave": 1,
+              "globalTick": 9,
+              "localTick": 9,
+              "generated": 3,
+              "sorted": 0,
+              "leaked": 3,
+              "points": 8,
+              "clarity": 0
+            }
+          ],
+          "outcome": "loss"
+        },
+        "shot": {
+          "file": "09-failure.png",
+          "sha256": "edf9897a42ec54317a74ca7f47c05fd8e0fa4df6569f55086cadb1521b7b4bdb"
+        }
+      }
+    },
+    {
+      "id": "UI10-automatic-tick-pause-holds",
+      "pass": true,
+      "actual": {
+        "actualPausedGlobalTick": 1,
+        "noAdvanceWhilePaused": true
+      }
+    },
+    {
+      "id": "UI11-offline-reload-initial",
+      "pass": true,
+      "actual": {
+        "active": 0,
+        "journal": 0
+      }
+    },
+    {
+      "id": "UI12-narrow-touch-controls",
+      "pass": true,
+      "actual": {
+        "actualViewport": [
+          390,
+          844
+        ],
+        "actualStations": {
+          "P1": {
+            "slot": "P1",
+            "color": "B",
+            "level": 1,
+            "cooldown": 2,
+            "nextReady": 0
+          },
+          "P2": {
+            "slot": "P2",
+            "color": "A",
+            "level": 1,
+            "cooldown": 2,
+            "nextReady": 0
+          },
+          "P3": null
+        },
+        "shots": [
+          {
+            "file": "10-narrow-start.png",
+            "sha256": "0042ebf8f591a30a766ff814c812672a517a487feb68b306a70603ab235f71d8"
+          },
+          {
+            "file": "11-narrow-controls.png",
+            "sha256": "4b61bc0be54b15d883a65d7055eb323d3ba59e7e57b93bc715b7102fd4348bfa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "UI13-narrow-touch-step-and-reset",
+      "pass": true,
+      "actual": {
+        "actual": {
+          "type": "sort",
+          "wave": 1,
+          "globalTick": 1,
+          "localTick": 1,
+          "id": 1,
+          "color": "B",
+          "spawnLocal": 0,
+          "spawnTick": 0,
+          "x": 1,
+          "slot": "P1",
+          "level": 1,
+          "cooldown": 2,
+          "nextReady": 3,
+          "pointsAfter": 1
+        },
+        "shot": {
+          "file": "12-narrow-tick.png",
+          "sha256": "eeab78cd7276c3ea3fd57e673ae70ae655ad1557bfec42735fb8a00631409e4e"
+        }
+      }
+    }
+  ],
+  "requests": [
+    {
+      "protocol": "file:",
+      "file": "index.html"
+    },
+    {
+      "protocol": "file:",
+      "file": "style.css"
+    },
+    {
+      "protocol": "file:",
+      "file": "core.js"
+    },
+    {
+      "protocol": "file:",
+      "file": "ui.js"
+    },
+    {
+      "protocol": "file:",
+      "file": "index.html"
+    },
+    {
+      "protocol": "file:",
+      "file": "style.css"
+    },
+    {
+      "protocol": "file:",
+      "file": "core.js"
+    },
+    {
+      "protocol": "file:",
+      "file": "ui.js"
+    },
+    {
+      "protocol": "file:",
+      "file": "index.html"
+    },
+    {
+      "protocol": "file:",
+      "file": "style.css"
+    },
+    {
+      "protocol": "file:",
+      "file": "core.js"
+    },
+    {
+      "protocol": "file:",
+      "file": "ui.js"
+    }
+  ],
+  "remote": [],
+  "jsExceptions": [],
+  "consoleErrors": []
+}

@@ -1,0 +1,305 @@
+{
+  "scope": "independent executable rule grader; private evaluator; not official acceptance",
+  "target": "core.js",
+  "target_sha256": "8bce4351eca0bae1cb2c9dfa1b8ca4e46a545a2a440cfa734136988121bf277c",
+  "groups": {
+    "P01": {
+      "passed": 0,
+      "total": 6
+    },
+    "P02": {
+      "passed": 1,
+      "total": 5
+    },
+    "P03": {
+      "passed": 0,
+      "total": 4
+    },
+    "P04": {
+      "passed": 0,
+      "total": 6
+    },
+    "W01": {
+      "passed": 0,
+      "total": 4
+    },
+    "W02": {
+      "passed": 0,
+      "total": 3
+    },
+    "W03": {
+      "passed": 0,
+      "total": 4
+    },
+    "E01": {
+      "passed": 1,
+      "total": 4
+    },
+    "T01": {
+      "passed": 0,
+      "total": 7
+    }
+  },
+  "tests": [
+    {
+      "group": "P01",
+      "name": "initial full state schema and API",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P01",
+      "name": "integer coverage includes only x1,2,3",
+      "status": "FAIL",
+      "reason": "cover 1\n\nfalse !== true\n"
+    },
+    {
+      "group": "P01",
+      "name": "real START creates local0 at x0, cannot sort before next tick",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P01",
+      "name": "newborn local4 remains x0 despite ready matched station",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P01",
+      "name": "real base cooldown forces service at x2 and x3",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P01",
+      "name": "unmatched bead exits x4 before later sort",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P02",
+      "name": "actual color exclusion",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P02",
+      "name": "actual station order P1 precedes P3 and no duplicate sort",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P02",
+      "name": "actual global FIFO under simultaneous competing active B",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P02",
+      "name": "isolated selector prioritizes spawnTick then ID, not array order or newest",
+      "status": "FAIL",
+      "reason": "Cannot read properties of null (reading 'id')"
+    },
+    {
+      "group": "P02",
+      "name": "pure selector rejects no-matching, blocked and out-of-coverage inputs",
+      "status": "PASS"
+    },
+    {
+      "group": "P03",
+      "name": "normal cooldown global t1 then ready t3",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P03",
+      "name": "upgrade exact cost3/cd1 and leaves existing readiness",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P03",
+      "name": "upgraded B handles three consecutive positions, nextReady=t+1",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P03",
+      "name": "A cooldown persists across wave start without clock reset",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P04",
+      "name": "invalid slot/color and unknown/invalid action atomic",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P04",
+      "name": "occupied station and budget-exhausted build atomic",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P04",
+      "name": "upgrade empty, invalid slot, insufficient budget atomic",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P04",
+      "name": "max upgrade level atomic (even when current points insufficient)",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P04",
+      "name": "no build/upgrade/start while running or paused",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "P04",
+      "name": "invalid null state returns original reference",
+      "status": "FAIL",
+      "reason": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'NOT_IMPLEMENTED'\n- 'INVALID_STATE'\n"
+    },
+    {
+      "group": "W01",
+      "name": "wave1 cannot end while future fixture spawn pending",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "W01",
+      "name": "exact first-wave boundary counts and clock",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "W01",
+      "name": "next wave local reset and zero-time birth, cumulative remains",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "W01",
+      "name": "second boundary totals, build/upgrade budget",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "W02",
+      "name": "natural no-station loss, exact leakage times and third-leak skip",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "W02",
+      "name": "isolated delayed-ready fixture: third leak precedes viable same-color sort",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "W02",
+      "name": "all terminal commands except RESET locked atomically",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "W03",
+      "name": "two-leak natural route still resolves all 22 with positive clarity",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "W03",
+      "name": "buyer alternate route: only B upgraded, 20 sorted/2 leaks/17 points",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "W03",
+      "name": "win locks all commands except RESET",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "W03",
+      "name": "slot allocation alternatives remain valid",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "E01",
+      "name": "hand-frozen 22 processing moments, station, identity and wave",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "E01",
+      "name": "public immutable fixture content agrees with frozen 4/6/12 arrivals",
+      "status": "PASS"
+    },
+    {
+      "group": "E01",
+      "name": "actual spawn identity/order of all 22 beads",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "E01",
+      "name": "cumulative conservation invariants detect actual corrupt point state",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "T01",
+      "name": "pause freezes time; STEP exact one tick while retaining paused",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "T01",
+      "name": "pause/step/resume state guards and no time mutation",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "T01",
+      "name": "single paused step at wave completion auto-returns plan",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "T01",
+      "name": "snapshot is a detached deep copy",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "T01",
+      "name": "replay exact deterministic valid and rejected action results",
+      "status": "FAIL",
+      "reason": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ []\n- [\n-   {\n-     ok: false,\n-     reason: 'NOT_RUNNING'\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: false,\n-     reason: 'NOT_RUNNING'\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   },\n-   {\n-     ok: true,\n-     reason: null\n-   }\n- ]\n"
+    },
+    {
+      "group": "T01",
+      "name": "reset during running and after loss creates clean state",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    },
+    {
+      "group": "T01",
+      "name": "seeded mixed action differential replay",
+      "status": "FAIL",
+      "reason": "candidate invariant checker rejects valid state\n+ actual - expected\n\n+ [\n+   'NOT_IMPLEMENTED'\n+ ]\n- []\n"
+    }
+  ],
+  "summary": {
+    "passed": 2,
+    "total": 43
+  }
+}

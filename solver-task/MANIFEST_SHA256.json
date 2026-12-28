@@ -1,0 +1,45 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "brief.md": {
+      "bytes": 9679,
+      "sha256": "4ffdbacb037a334067966841f696dc7ad60a0fe78002f8698f02793840d8d682"
+    },
+    "ORIGINAL_REQUIREMENTS.md": {
+      "bytes": 2064,
+      "sha256": "5691339708ceefa95c8ca76454d293310e04b80e27b122b9d49071c409390b56"
+    },
+    "README.md": {
+      "bytes": 408,
+      "sha256": "a7937968396cffa8698398045203f77b7bb9f97ca324bff5d94bf3219faf949d"
+    },
+    "RUN-SOLVER.md": {
+      "bytes": 1268,
+      "sha256": "d25936fd0637f53123f29320e710b581f0e4c78fbf1e7bee8c60f84ddce6d5b9"
+    },
+    "SOURCES.md": {
+      "bytes": 1992,
+      "sha256": "ce892cd001317b5f7fac365d5f32f8d2c8fa156a3a00a0857760ecf2c0f13988"
+    },
+    "starter/core.js": {
+      "bytes": 2231,
+      "sha256": "8bce4351eca0bae1cb2c9dfa1b8ca4e46a545a2a440cfa734136988121bf277c"
+    },
+    "starter/index.html": {
+      "bytes": 1357,
+      "sha256": "9d46cb22840e72b6653d1d6645f73ee8c48ff6616f9327749863da31dc76be07"
+    },
+    "starter/style.css": {
+      "bytes": 888,
+      "sha256": "f9707cf871690ab018ae73a600cd4175a6f3b883a94e5e35980888ac38e86cb0"
+    },
+    "starter/ui.js": {
+      "bytes": 1145,
+      "sha256": "ad403c3dd6d7d46045e8d93b3bfa05c2074489452941c0a4717623ece4b8182e"
+    },
+    "verify_package.py": {
+      "bytes": 1013,
+      "sha256": "2205b3067e13890d5f885f2d786ce29a0b652890ae3c57428744344abce28d9d"
+    }
+  }
+}

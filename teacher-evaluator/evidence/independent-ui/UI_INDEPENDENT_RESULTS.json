@@ -1,0 +1,348 @@
+{
+  "scope": "independent UI01 real Chrome user-input acceptance; no state injection and no official acceptance claim",
+  "entry": "index.html",
+  "source_sha256": {
+    "index.html": "c52327fb7bff69590bd64d718b34ab148c9c183c4093d7420d6f4e920b935963",
+    "core.js": "d8ac31439488f3f77f81533d2705c2f3edd7f9fed4500b3e75b92aa5489e14fe",
+    "ui.js": "a8ba9c1d63dad8ec9834756ffc9ce09d919b4087adae64083270f7c7e48d4662",
+    "style.css": "32dddd3fc4b31d638196a54eacdc50d18eacc26f93ffb041a79c730cbfbe8124"
+  },
+  "tests": [
+    {
+      "name": "file:// native Canvas initial state and accessible shape/text labels",
+      "status": "PASS",
+      "details": {
+        "protocol": "file:",
+        "canvas": [
+          722,
+          365
+        ],
+        "colors": 136,
+        "textA": "建设 A\n圆形 · 4 点",
+        "textB": "建设 B\n菱形 · 4 点",
+        "points": "8",
+        "clarity": "3",
+        "documentWidth": 1265,
+        "windowWidth": 1280
+      }
+    },
+    {
+      "name": "real timer produces TICK, physical pause freezes and reset restores",
+      "status": "PASS",
+      "details": {
+        "automatic_tick": 1,
+        "paused_wait_ms": 1050
+      }
+    },
+    {
+      "name": "desktop true mouse/Canvas/keyboard/manual steps, every 22 event moment and final win",
+      "status": "PASS",
+      "details": {
+        "final": {
+          "fields": [
+            "won",
+            3,
+            3,
+            34,
+            12,
+            22,
+            22,
+            0,
+            16,
+            3,
+            8,
+            6,
+            12,
+            12,
+            0,
+            "win"
+          ],
+          "stations": {
+            "P1": {
+              "slot": "P1",
+              "color": "B",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 35
+            },
+            "P2": {
+              "slot": "P2",
+              "color": "A",
+              "level": 2,
+              "cooldown": 1,
+              "nextReady": 32
+            },
+            "P3": null
+          },
+          "active": [],
+          "sort": [
+            [
+              1,
+              1,
+              1,
+              1,
+              "B",
+              "P1"
+            ],
+            [
+              1,
+              5,
+              5,
+              2,
+              "B",
+              "P1"
+            ],
+            [
+              1,
+              6,
+              6,
+              3,
+              "A",
+              "P2"
+            ],
+            [
+              1,
+              10,
+              10,
+              4,
+              "A",
+              "P2"
+            ],
+            [
+              2,
+              1,
+              11,
+              5,
+              "B",
+              "P1"
+            ],
+            [
+              2,
+              2,
+              12,
+              6,
+              "B",
+              "P1"
+            ],
+            [
+              2,
+              3,
+              13,
+              7,
+              "B",
+              "P1"
+            ],
+            [
+              2,
+              8,
+              18,
+              8,
+              "A",
+              "P2"
+            ],
+            [
+              2,
+              10,
+              20,
+              9,
+              "A",
+              "P2"
+            ],
+            [
+              2,
+              12,
+              22,
+              10,
+              "A",
+              "P2"
+            ],
+            [
+              3,
+              4,
+              26,
+              11,
+              "A",
+              "P2"
+            ],
+            [
+              3,
+              5,
+              27,
+              12,
+              "A",
+              "P2"
+            ],
+            [
+              3,
+              6,
+              28,
+              13,
+              "A",
+              "P2"
+            ],
+            [
+              3,
+              7,
+              29,
+              15,
+              "B",
+              "P1"
+            ],
+            [
+              3,
+              7,
+              29,
+              14,
+              "A",
+              "P2"
+            ],
+            [
+              3,
+              8,
+              30,
+              17,
+              "B",
+              "P1"
+            ],
+            [
+              3,
+              8,
+              30,
+              16,
+              "A",
+              "P2"
+            ],
+            [
+              3,
+              9,
+              31,
+              19,
+              "B",
+              "P1"
+            ],
+            [
+              3,
+              9,
+              31,
+              18,
+              "A",
+              "P2"
+            ],
+            [
+              3,
+              10,
+              32,
+              20,
+              "B",
+              "P1"
+            ],
+            [
+              3,
+              11,
+              33,
+              21,
+              "B",
+              "P1"
+            ],
+            [
+              3,
+              12,
+              34,
+              22,
+              "B",
+              "P1"
+            ]
+          ]
+        },
+        "actions": 44
+      }
+    },
+    {
+      "name": "actual replay reproduces terminal, reset restores state and journal",
+      "status": "PASS",
+      "details": {
+        "replayed_journal": 44
+      }
+    },
+    {
+      "name": "actual no-build loss, exact third leak skips later spawn, terminal controls locked",
+      "status": "PASS",
+      "details": {
+        "lost_at": 9,
+        "terminal_disabled": {
+          "#start-btn": true,
+          "#build-a": true,
+          "#build-b": true,
+          "#upgrade-btn": true,
+          "#tick-btn": true
+        }
+      }
+    },
+    {
+      "name": "390x844 touch emulation, no horizontal overflow, real offline file reload and gameplay",
+      "status": "PASS",
+      "details": {
+        "dims": {
+          "width": 390,
+          "docWidth": 390,
+          "canvasWidth": 338,
+          "protocol": "file:"
+        },
+        "actual_touch_tick": 2,
+        "actual_sorted": 1,
+        "offline": true
+      }
+    },
+    {
+      "name": "no actual page JavaScript exceptions, console errors or HTTP requests",
+      "status": "PASS",
+      "details": {
+        "js_exceptions": 0,
+        "console_errors": 0,
+        "http_requests": 0
+      }
+    }
+  ],
+  "screen_images": [
+    {
+      "file": "desktop_initial.png",
+      "sha256": "906361568251ffa462e9db28db9048ea5f8e68513a958258cd09fab424850340"
+    },
+    {
+      "file": "desktop_wave1.png",
+      "sha256": "7dea4a7613261aaee4a33d1f15f806ee34576c19d6b24a5c9e3f49095c6a0c5f"
+    },
+    {
+      "file": "desktop_wave3_ingress.png",
+      "sha256": "ab491bb5565f0e73be7a7a2b9d9bbbeb55d883e7f056797e989f3673517bdcf8"
+    },
+    {
+      "file": "desktop_win.png",
+      "sha256": "97b67a230abb0a047d6c6231a022b7777517272f29c7a5032980beac809b9870"
+    },
+    {
+      "file": "desktop_loss.png",
+      "sha256": "c3c800e007a5a47874e00fd400342cd2aae19540fc33688bdcd3dbaa6a77e865"
+    },
+    {
+      "file": "narrow_offline_initial.png",
+      "sha256": "8fd7735af6df0f840bc659e0101bc8925e65daf020638b9385484fe599322eea"
+    },
+    {
+      "file": "narrow_touch_playing.png",
+      "sha256": "8bc9e85cec74e2badce3099d811257e67a6ffc19d62106701b3c80db70fb8d87"
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "after_sha256": {
+    "index.html": "c52327fb7bff69590bd64d718b34ab148c9c183c4093d7420d6f4e920b935963",
+    "core.js": "d8ac31439488f3f77f81533d2705c2f3edd7f9fed4500b3e75b92aa5489e14fe",
+    "ui.js": "a8ba9c1d63dad8ec9834756ffc9ce09d919b4087adae64083270f7c7e48d4662",
+    "style.css": "32dddd3fc4b31d638196a54eacdc50d18eacc26f93ffb041a79c730cbfbe8124"
+  },
+  "source_unchanged": true,
+  "summary": {
+    "passed": 7,
+    "total": 7
+  }
+}

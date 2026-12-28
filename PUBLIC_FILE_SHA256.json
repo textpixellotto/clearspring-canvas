@@ -1,0 +1,225 @@
+{
+  "scope": "explicit public delivery artifacts only; public teacher contents are role-labeled, not private account data",
+  "files": {
+    "ClearSpring-Evaluator-Reference.zip": {
+      "bytes": 7127228,
+      "sha256": "9aa08f0599f78e416fc1a5e79c0d3116310705f985b5b473163115c66da368c4"
+    },
+    "ClearSpring-Solver-Task.zip": {
+      "bytes": 14559,
+      "sha256": "500e5ee7c0df8a255d36310093d68f58a5b333dfb73c7b41b5e6dbdfb2760022"
+    },
+    "DELIVERY_SUMMARY_FOR_BUYER.md": {
+      "bytes": 3262,
+      "sha256": "7ca57af17c7f88fbf5950fcb2d788feae4d741956552d1275c180466aef3a2a8"
+    },
+    "README.md": {
+      "bytes": 1851,
+      "sha256": "896242ad04153f72387a25ec73b244fb8955a9db47264d5afbf8aefb98c7e803"
+    },
+    "solver-task/brief.md": {
+      "bytes": 9679,
+      "sha256": "4ffdbacb037a334067966841f696dc7ad60a0fe78002f8698f02793840d8d682"
+    },
+    "solver-task/MANIFEST_SHA256.json": {
+      "bytes": 1442,
+      "sha256": "f1253179073f7fbe91ed545a0e3f53fd96915e880473d198ef383341f119114a"
+    },
+    "solver-task/ORIGINAL_REQUIREMENTS.md": {
+      "bytes": 2064,
+      "sha256": "5691339708ceefa95c8ca76454d293310e04b80e27b122b9d49071c409390b56"
+    },
+    "solver-task/README.md": {
+      "bytes": 408,
+      "sha256": "a7937968396cffa8698398045203f77b7bb9f97ca324bff5d94bf3219faf949d"
+    },
+    "solver-task/RUN-SOLVER.md": {
+      "bytes": 1268,
+      "sha256": "d25936fd0637f53123f29320e710b581f0e4c78fbf1e7bee8c60f84ddce6d5b9"
+    },
+    "solver-task/SOURCES.md": {
+      "bytes": 1992,
+      "sha256": "ce892cd001317b5f7fac365d5f32f8d2c8fa156a3a00a0857760ecf2c0f13988"
+    },
+    "solver-task/starter/core.js": {
+      "bytes": 2231,
+      "sha256": "8bce4351eca0bae1cb2c9dfa1b8ca4e46a545a2a440cfa734136988121bf277c"
+    },
+    "solver-task/starter/index.html": {
+      "bytes": 1357,
+      "sha256": "9d46cb22840e72b6653d1d6645f73ee8c48ff6616f9327749863da31dc76be07"
+    },
+    "solver-task/starter/style.css": {
+      "bytes": 888,
+      "sha256": "f9707cf871690ab018ae73a600cd4175a6f3b883a94e5e35980888ac38e86cb0"
+    },
+    "solver-task/starter/ui.js": {
+      "bytes": 1145,
+      "sha256": "ad403c3dd6d7d46045e8d93b3bfa05c2074489452941c0a4717623ece4b8182e"
+    },
+    "solver-task/verify_package.py": {
+      "bytes": 1013,
+      "sha256": "2205b3067e13890d5f885f2d786ce29a0b652890ae3c57428744344abce28d9d"
+    },
+    "teacher-evaluator/ACCEPTANCE_MAP.md": {
+      "bytes": 3830,
+      "sha256": "d197c13914c8584b2bb0a14f4e67e9b2ff2db934c6ace7bea0fb73552f1a15b4"
+    },
+    "teacher-evaluator/brief.md": {
+      "bytes": 9679,
+      "sha256": "4ffdbacb037a334067966841f696dc7ad60a0fe78002f8698f02793840d8d682"
+    },
+    "teacher-evaluator/evidence/AI_PLAY_TRACE.json": {
+      "bytes": 46851,
+      "sha256": "3221880d04c1f6e3937b4eb6f3025e7cfaf1cb3cd2369d5e31028cbe68b2a150"
+    },
+    "teacher-evaluator/evidence/AI_SORT_EVENTS.csv": {
+      "bytes": 802,
+      "sha256": "62c445f232af29baa32b42df2be5f119810dae2990cb9a65647a2187ad3b4ef9"
+    },
+    "teacher-evaluator/evidence/browser_playtest.cjs": {
+      "bytes": 12785,
+      "sha256": "54e53b0ad70c09cca4ead5d9de558521bf6ca21fda80449df00573e64a492fd0"
+    },
+    "teacher-evaluator/evidence/BROWSER_PLAYTEST.json": {
+      "bytes": 398553,
+      "sha256": "23fac6cb93060909e69e337c3f72923b6cfe92c473c6c4e7fa7bf0f117c548e7"
+    },
+    "teacher-evaluator/evidence/independent-core/alternate-results.json": {
+      "bytes": 6336,
+      "sha256": "3928668e79ca8fba91de307acb3bddd6367fc146e2e3d873b80b562f4c1a1484"
+    },
+    "teacher-evaluator/evidence/independent-core/negative/NEGATIVE_SUMMARY.json": {
+      "bytes": 9054,
+      "sha256": "07b5af7ce9dce0c141680c5deb0ddf52f11f8275ff20ae4f09b32267011fdcb5"
+    },
+    "teacher-evaluator/evidence/independent-core/reference-results.json": {
+      "bytes": 6330,
+      "sha256": "477476fead296293bde0f28805bfa59c739e40c9a9e58649569d27e45ed51141"
+    },
+    "teacher-evaluator/evidence/independent-core/starter-results.json": {
+      "bytes": 14132,
+      "sha256": "e130c8b36058861eeb161c9835f0b16eed18fce6d3c208ae50dec6fe12a221db"
+    },
+    "teacher-evaluator/evidence/independent-ui/UI_INDEPENDENT_RESULTS.json": {
+      "bytes": 7896,
+      "sha256": "2490cb874dc4e1fa2e726cc7f5e52440f28abf34db5b36f99063b369274f2ba6"
+    },
+    "teacher-evaluator/evidence/INDEPENDENT_ACCEPTANCE_RESULTS.md": {
+      "bytes": 5979,
+      "sha256": "d96db9045373fa07944a94178a0e12bca9bd19f2205839448512d94e928bba4d"
+    },
+    "teacher-evaluator/evidence/reference-screens/desktop-won.png": {
+      "bytes": 406457,
+      "sha256": "08c3d9cc7887d3b749ffbf9fd7bca507ef5323b70d22b1bad652738839b0629d"
+    },
+    "teacher-evaluator/evidence/ui-dev-screens/01-initial-desktop.png": {
+      "bytes": 358778,
+      "sha256": "5019db583937d20c16345a1be0a5556dad31dd2345163958f5d6f81b6997aa32"
+    },
+    "teacher-evaluator/evidence/ui-dev-screens/12-narrow-tick.png": {
+      "bytes": 103874,
+      "sha256": "eeab78cd7276c3ea3fd57e673ae70ae655ad1557bfec42735fb8a00631409e4e"
+    },
+    "teacher-evaluator/evidence/UI_DEV_VERIFIED.json": {
+      "bytes": 31512,
+      "sha256": "a9f32167d15030b38c0259cd8ce8790b84f55bb3521bf6ec28517ae7da4ee26a"
+    },
+    "teacher-evaluator/evidence/verify-ui.cjs": {
+      "bytes": 15107,
+      "sha256": "fef4a1966113cc16164b49fa4982fb23fdc8866345b55ba819be6626292b7785"
+    },
+    "teacher-evaluator/grader/alternate-private/alternate.cjs": {
+      "bytes": 5947,
+      "sha256": "ca586f17cf58945a1de52d57836b0ec5606ca9141b4d41ddfc085329fcaa1f06"
+    },
+    "teacher-evaluator/grader/chrome_cdp.cjs": {
+      "bytes": 5730,
+      "sha256": "36be65d73396afa5ee20b029266cb2fe5d95d7b8f25b50eddbbc0d7b0c8c4090"
+    },
+    "teacher-evaluator/grader/fixture.cjs": {
+      "bytes": 1842,
+      "sha256": "97df2ff383b884ba1d11b79d93237e336375df669e74fc37a6b054850019eed3"
+    },
+    "teacher-evaluator/grader/oracle.cjs": {
+      "bytes": 5131,
+      "sha256": "e1835310630b4626a7c963dfb9b20d4920dcd896606148d2db77f7e4309f73b0"
+    },
+    "teacher-evaluator/grader/replay_trace.cjs": {
+      "bytes": 590,
+      "sha256": "c6b452b5892b4fe5593c78157832cafd037e3086c32cef080d95d71e08989938"
+    },
+    "teacher-evaluator/grader/run_negative.cjs": {
+      "bytes": 5993,
+      "sha256": "8285ee8720803d90202c2145410a7d57a8cf6c85da8d7ff7212ffefaa742f4fc"
+    },
+    "teacher-evaluator/grader/test_core.cjs": {
+      "bytes": 16049,
+      "sha256": "6bda2e290513bfd4b3f3a5e554a748484376b9914fbc68484b9f32de8d911d8c"
+    },
+    "teacher-evaluator/grader/verify.cjs": {
+      "bytes": 20002,
+      "sha256": "fa919c798b4310e5d6bf97afcc3368488e2f9c054bc0547b7f530f59fb2cd8c0"
+    },
+    "teacher-evaluator/grader/verify_browser.cjs": {
+      "bytes": 10199,
+      "sha256": "8fcf87b3b591240908f50416f6fc115db8c807fd3807e12988275941bcf81e7b"
+    },
+    "teacher-evaluator/ORIGINAL_REQUIREMENTS.md": {
+      "bytes": 2064,
+      "sha256": "5691339708ceefa95c8ca76454d293310e04b80e27b122b9d49071c409390b56"
+    },
+    "teacher-evaluator/PLAYTEST.md": {
+      "bytes": 4836,
+      "sha256": "ed0b465a2d102376a164a772fdc3287343bd411737f5338db1d5c730390a7a7f"
+    },
+    "teacher-evaluator/README.md": {
+      "bytes": 1182,
+      "sha256": "69c14c40816547eb7c71b353b71304cf64f9554984b5c4f30c21dc9f320f9c3f"
+    },
+    "teacher-evaluator/reference/core.js": {
+      "bytes": 12503,
+      "sha256": "d8ac31439488f3f77f81533d2705c2f3edd7f9fed4500b3e75b92aa5489e14fe"
+    },
+    "teacher-evaluator/reference/index.html": {
+      "bytes": 6428,
+      "sha256": "c52327fb7bff69590bd64d718b34ab148c9c183c4093d7420d6f4e920b935963"
+    },
+    "teacher-evaluator/reference/style.css": {
+      "bytes": 10706,
+      "sha256": "32dddd3fc4b31d638196a54eacdc50d18eacc26f93ffb041a79c730cbfbe8124"
+    },
+    "teacher-evaluator/reference/ui.js": {
+      "bytes": 17957,
+      "sha256": "a8ba9c1d63dad8ec9834756ffc9ce09d919b4087adae64083270f7c7e48d4662"
+    },
+    "teacher-evaluator/RUN-SOLVER.md": {
+      "bytes": 1268,
+      "sha256": "d25936fd0637f53123f29320e710b581f0e4c78fbf1e7bee8c60f84ddce6d5b9"
+    },
+    "teacher-evaluator/RUN.md": {
+      "bytes": 4188,
+      "sha256": "51de3fa18654223ab691f1678b12fb8ac581cfe6359070d1000a0f34107dab69"
+    },
+    "teacher-evaluator/SOURCES.md": {
+      "bytes": 1992,
+      "sha256": "ce892cd001317b5f7fac365d5f32f8d2c8fa156a3a00a0857760ecf2c0f13988"
+    },
+    "teacher-evaluator/starter/core.js": {
+      "bytes": 2231,
+      "sha256": "8bce4351eca0bae1cb2c9dfa1b8ca4e46a545a2a440cfa734136988121bf277c"
+    },
+    "teacher-evaluator/starter/index.html": {
+      "bytes": 1357,
+      "sha256": "9d46cb22840e72b6653d1d6645f73ee8c48ff6616f9327749863da31dc76be07"
+    },
+    "teacher-evaluator/starter/style.css": {
+      "bytes": 888,
+      "sha256": "f9707cf871690ab018ae73a600cd4175a6f3b883a94e5e35980888ac38e86cb0"
+    },
+    "teacher-evaluator/starter/ui.js": {
+      "bytes": 1145,
+      "sha256": "ad403c3dd6d7d46045e8d93b3bfa05c2074489452941c0a4717623ece4b8182e"
+    }
+  }
+}

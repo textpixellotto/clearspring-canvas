@@ -1,0 +1,234 @@
+{
+  "source": "core.js",
+  "sha256_before": "d8ac31439488f3f77f81533d2705c2f3edd7f9fed4500b3e75b92aa5489e14fe",
+  "grader_sha256": "fa919c798b4310e5d6bf97afcc3368488e2f9c054bc0547b7f530f59fb2cd8c0",
+  "cases": {
+    "same-total-wrong-position": {
+      "target_group": "P01",
+      "target_test": "real START creates local0 at x0, cannot sort before next tick",
+      "actual": "FAIL",
+      "reason": "semantic transition {\"type\":\"START_WAVE\"}\n+ actual - expected\n... Skipped lines\n\n  {\n    active: [\n      {\n        color: 'B',\n        id: 1,\n...\n        wave: 1,\n+       x: 1\n-       x: 0\n      }\n    ],\n    buildSpend: 8,\n    clarity: 3,\n    completedWaves: 0,\n",
+      "exit": 1,
+      "same_counts_required": true,
+      "counts": {
+        "fault": "same-total-wrong-position",
+        "expected_counts": [
+          1,
+          0,
+          0,
+          0,
+          3,
+          1
+        ],
+        "actual_counts": [
+          1,
+          0,
+          0,
+          0,
+          3,
+          1
+        ],
+        "equal_counts": true
+      },
+      "caught": true
+    },
+    "same-total-wrong-fifo": {
+      "target_group": "P02",
+      "target_test": "actual global FIFO under simultaneous competing active B",
+      "actual": "FAIL",
+      "reason": "semantic transition {\"type\":\"TICK\"}\n+ actual - expected\n... Skipped lines\n\n  {\n    active: [\n      {\n        color: 'B',\n+       id: 6,\n+       spawnLocal: 1,\n+       spawnTick: 11,\n-       id: 7,\n-       spawnLocal: 2,\n-       spawnTick: 12,\n        wave: 2,\n+       x: 2\n-       x: 1\n      }\n    ],\n    buildSpend: 8,\n    clarity: 3,\n    completedWaves: 1,\n...\n        globalTick: 13,\n+       id: 7,\n-       id: 6,\n        level: 1,\n        localTick: 3,\n        nextReady: 15,\n        pointsAfter: 6,\n        slot: 'P1',\n+       spawnLocal: 2,\n+       spawnTick: 12,\n-       spawnLocal: 1,\n-       spawnTick: 11,\n        type: 'sort',\n        wave: 2,\n+       x: 1\n-       x: 2\n      }\n    ],\n    generated: 7,\n    globalTick: 13,\n    leaked: 0,\n",
+      "exit": 1,
+      "same_counts_required": true,
+      "counts": {
+        "fault": "same-total-wrong-fifo",
+        "expected_counts": [
+          7,
+          6,
+          0,
+          6,
+          3,
+          1
+        ],
+        "actual_counts": [
+          7,
+          6,
+          0,
+          6,
+          3,
+          1
+        ],
+        "equal_counts": true
+      },
+      "caught": true
+    },
+    "same-total-wrong-station": {
+      "target_group": "P02",
+      "target_test": "actual station order P1 precedes P3 and no duplicate sort",
+      "actual": "FAIL",
+      "reason": "semantic transition {\"type\":\"TICK\"}\n+ actual - expected\n... Skipped lines\n\n  {\n    active: [],\n    buildSpend: 8,\n    clarity: 3,\n    completedWaves: 0,\n...\n        pointsAfter: 1,\n+       slot: 'P3',\n-       slot: 'P1',\n        spawnLocal: 0,\n        spawnTick: 0,\n        type: 'sort',\n        wave: 1,\n        x: 1\n",
+      "exit": 1,
+      "same_counts_required": true,
+      "counts": {
+        "fault": "same-total-wrong-station",
+        "expected_counts": [
+          1,
+          1,
+          0,
+          1,
+          3,
+          0
+        ],
+        "actual_counts": [
+          1,
+          1,
+          0,
+          1,
+          3,
+          0
+        ],
+        "equal_counts": true
+      },
+      "caught": true
+    },
+    "same-total-wrong-cooldown": {
+      "target_group": "P03",
+      "target_test": "normal cooldown global t1 then ready t3",
+      "actual": "FAIL",
+      "reason": "semantic transition {\"type\":\"TICK\"}\n+ actual - expected\n... Skipped lines\n\n  {\n    active: [],\n    buildSpend: 8,\n    clarity: 3,\n    completedWaves: 0,\n...\n        localTick: 1,\n+       nextReady: 4,\n-       nextReady: 3,\n        pointsAfter: 1,\n        slot: 'P1',\n        spawnLocal: 0,\n        spawnTick: 0,\n        type: 'sort',\n...\n        level: 1,\n+       nextReady: 4,\n-       nextReady: 3,\n        slot: 'P1'\n      },\n      P2: {\n        color: 'A',\n        cooldown: 2,\n",
+      "exit": 1,
+      "same_counts_required": true,
+      "counts": {
+        "fault": "same-total-wrong-cooldown",
+        "expected_counts": [
+          1,
+          1,
+          0,
+          1,
+          3,
+          0
+        ],
+        "actual_counts": [
+          1,
+          1,
+          0,
+          1,
+          3,
+          0
+        ],
+        "equal_counts": true
+      },
+      "caught": true
+    },
+    "same-total-wrong-id": {
+      "target_group": "E01",
+      "target_test": "hand-frozen 22 processing moments, station, identity and wave",
+      "actual": "FAIL",
+      "reason": "semantic transition {\"type\":\"TICK\"}\n+ actual - expected\n... Skipped lines\n\n  {\n    active: [],\n    buildSpend: 8,\n    clarity: 3,\n    completedWaves: 3,\n...\n        globalTick: 34,\n+       id: 21,\n-       id: 22,\n        level: 2,\n        localTick: 12,\n        nextReady: 35,\n        pointsAfter: 16,\n        slot: 'P1',\n",
+      "exit": 1,
+      "same_counts_required": true,
+      "counts": {
+        "fault": "same-total-wrong-id",
+        "expected_counts": [
+          22,
+          20,
+          2,
+          14,
+          1,
+          0
+        ],
+        "actual_counts": [
+          22,
+          20,
+          2,
+          14,
+          1,
+          0
+        ],
+        "equal_counts": true
+      },
+      "caught": true
+    },
+    "same-total-wrong-color": {
+      "target_group": "E01",
+      "target_test": "hand-frozen 22 processing moments, station, identity and wave",
+      "actual": "FAIL",
+      "reason": "semantic transition {\"type\":\"TICK\"}\n+ actual - expected\n... Skipped lines\n\n  {\n    active: [],\n    buildSpend: 8,\n    clarity: 3,\n    completedWaves: 3,\n...\n      {\n+       color: 'A',\n-       color: 'B',\n        cooldown: 1,\n        globalTick: 34,\n        id: 22,\n        level: 2,\n        localTick: 12,\n",
+      "exit": 1,
+      "same_counts_required": true,
+      "counts": {
+        "fault": "same-total-wrong-color",
+        "expected_counts": [
+          22,
+          20,
+          2,
+          14,
+          1,
+          0
+        ],
+        "actual_counts": [
+          22,
+          20,
+          2,
+          14,
+          1,
+          0
+        ],
+        "equal_counts": true
+      },
+      "caught": true
+    },
+    "third-leak-late-spawn": {
+      "target_group": "W02",
+      "target_test": "natural no-station loss, exact leakage times and third-leak skip",
+      "actual": "FAIL",
+      "reason": "semantic transition {\"type\":\"TICK\"}\n+ actual - expected\n... Skipped lines\n\n  {\n+   active: [\n+     {\n+       color: 'A',\n+       id: 4,\n+       spawnLocal: 9,\n+       spawnTick: 9,\n+       wave: 1,\n+       x: 0\n+     }\n+   ],\n-   active: [],\n    buildSpend: 0,\n    clarity: 0,\n    completedWaves: 0,\n    events: [\n      {\n...\n      },\n+     {\n+       color: 'A',\n+       globalTick: 9,\n+       id: 4,\n+       localTick: 9,\n+       spawnLocal: 9,\n+       spawnTick: 9,\n+       type: 'spawn',\n+       wave: 1,\n+       x: 0\n+     }\n    ],\n+   generated: 4,\n-   generated: 3,\n    globalTick: 9,\n    leaked: 3,\n    localTick: 9,\n    outcome: 'loss',\n    phase: 'lost',\n...\n    wave: 1,\n+   waveGenerated: 4,\n-   waveGenerated: 3,\n    waveLeaked: 3,\n    waveSorted: 0\n  }\n",
+      "exit": 1,
+      "same_counts_required": false,
+      "counts": {
+        "fault": "third-leak-late-spawn",
+        "expected_counts": [
+          3,
+          0,
+          3,
+          8,
+          0,
+          0
+        ],
+        "actual_counts": [
+          4,
+          0,
+          3,
+          8,
+          0,
+          1
+        ],
+        "equal_counts": false
+      },
+      "caught": true
+    },
+    "rejection-new-reference": {
+      "target_group": "P04",
+      "target_test": "invalid slot/color and unknown/invalid action atomic",
+      "actual": "FAIL",
+      "reason": "rejected action must return exact same reference\n\n{\n  active: [],\n  buildSpend: 0,\n  clarity: 3,\n  completedWaves: 0,\n  events: [],\n  generated: 0,\n  globalTick: 0,\n  leaked: 0,\n  localTick: 0,\n  outcome: null,\n  phase: 'plan',\n  points: 8,\n  sorted: 0,\n  stations: {\n    P1: null,\n    P2: null,\n    P3: null\n  },\n  upgradeSpend: 0,\n  wave: 0,\n  waveGenerated: 0,\n  waveLeaked: 0,\n  waveSorted: 0\n}\n",
+      "exit": 1,
+      "same_counts_required": false,
+      "counts": null,
+      "caught": true
+    },
+    "pause-false-tick": {
+      "target_group": "T01",
+      "target_test": "pause freezes time; STEP exact one tick while retaining paused",
+      "actual": "FAIL",
+      "reason": "action result {\"type\":\"TICK\"}\n\ntrue !== false\n",
+      "exit": 1,
+      "same_counts_required": false,
+      "counts": null,
+      "caught": true
+    }
+  },
+  "sha256_after": "d8ac31439488f3f77f81533d2705c2f3edd7f9fed4500b3e75b92aa5489e14fe",
+  "source_unchanged": true,
+  "caught": 9,
+  "total": 9
+}
