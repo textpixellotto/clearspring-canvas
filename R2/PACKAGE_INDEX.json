@@ -1,0 +1,30 @@
+{
+  "state": "PRIVATE candidate; pending independent audit; not submitted",
+  "R1_pin": "6d5a04989e2a98cf1587eeb3f57e30797a786cf6",
+  "zip_files": [
+    {
+      "filename": "ClearSpring-R2-Solver.zip",
+      "bytes": 13994,
+      "sha256": "ab2878c4541fa70a9bece108829e6bdd24ff07ede3204e9bef29dc41bf54a037",
+      "files": 15
+    },
+    {
+      "filename": "ClearSpring-R2-Evaluator.zip",
+      "bytes": 2155541,
+      "sha256": "fa9f537ed9bf8dde23648d26137e4486786965c071acb243c26d2c20df17d3d0",
+      "files": 50
+    }
+  ],
+  "tests": {
+    "reference": 31,
+    "alternate": 31,
+    "starter": 2,
+    "total": 31,
+    "mutants": 9,
+    "mutants_total": 9,
+    "browser": {
+      "passed": 10,
+      "total": 10
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# Solver / STARTER
+从ZIP解压到全新目录。先读 ORIGINAL_REQUIREMENTS.md、brief.md、ART-DIRECTION.md 和 LICENSE，双击 starter/index.html 可打开占位画布。它故意未实现核心和全部UI，不能作为参考成品。starter/levels.js 与 levels.json 给出同一公开地形、站位、三波输入；model.js 提供公开开始状态和接口。请自行开发，可保留或重写占位UI，保持公开API、运行环境和需求不变。使用现代Chrome offline file:// 双击打开，不需要安装、联网、账号或第三方资源。提交你的实现、复现说明和独立可核验的测试、试玩。Evaluator包含参考答案及评判资料，不得与此求解包同发。

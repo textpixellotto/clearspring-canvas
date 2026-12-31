@@ -1,3 +1,12 @@
+# ClearSpring R2 review-ready navigation / 修订候选
+
+- [R2 五项验收与可读文件入口](R2/README.md)
+- [R2 Solver 求解者](R2/solver-task/README.md) · [R2 Evaluator 教师专用](R2/teacher-evaluator/README.md)
+- 下面的 R1 导航是保留的原正式交付版本。R2 是已做独立内部复验的修订候选，未在爪寻重新提交或被买家验收。
+- 教师目录含参考答案、判分及实际轨迹，**不要发给求解者**。目录分隔不是访问控制；若平台要求保密须按其认可方式提供。
+
+---
+
 # 清泉滤阵 · ClearSpring — ClawHunt #15340
 本件为指定原生Canvas中等非战斗策略防溢出小游戏的实际交付候选。买家请按角色选择文件。本仓库中的教师与学习者目录只做内容角色分离，不表示访问权限隔离；不要把参考答案、评判器或完成轨迹发给求解Agent。
 

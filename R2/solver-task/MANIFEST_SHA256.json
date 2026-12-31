@@ -1,0 +1,61 @@
+{
+  "version": "R2",
+  "files": {
+    "ART-DIRECTION.md": {
+      "sha256": "ad8eabab8e3a944937d574d763de0028e0c9b9df8b944c954dd74dd38090c573",
+      "bytes": 600
+    },
+    "brief.md": {
+      "sha256": "4522e9d6349b7903f2e5ce81171412dfd7e9ea1407d6c9da82aaa7d1c8421e13",
+      "bytes": 5782
+    },
+    "LICENSE": {
+      "sha256": "e7df7fddd8254c7e652644153d310d8a4b7c4aeb3b243b6c2562caf99a93a3b2",
+      "bytes": 1008
+    },
+    "ORIGINAL_REQUIREMENTS.md": {
+      "sha256": "5691339708ceefa95c8ca76454d293310e04b80e27b122b9d49071c409390b56",
+      "bytes": 2064
+    },
+    "README.md": {
+      "sha256": "144b931e7371d16f5c628c5b5cf590e913505c6109bc2273947095ef3cd3f236",
+      "bytes": 716
+    },
+    "RUN-SOLVER.md": {
+      "sha256": "144b931e7371d16f5c628c5b5cf590e913505c6109bc2273947095ef3cd3f236",
+      "bytes": 716
+    },
+    "SOURCES.md": {
+      "sha256": "609d233d4bc18138a6de78e058a895bf98ee0f3f030388642f7ee36514f90e8e",
+      "bytes": 418
+    },
+    "starter/index.html": {
+      "sha256": "101ade6b40015c1274306073a6465ec80b9827aea3c924eb371cc3a067ba07a1",
+      "bytes": 1411
+    },
+    "starter/levels.js": {
+      "sha256": "79c029ff1557f7524f7dc3fee88c61d2b029a8c6c5e24fd2a2ff9893687f29f8",
+      "bytes": 633
+    },
+    "starter/levels.json": {
+      "sha256": "1a4f16f9723de565976865e9737d98b0c972cf24f6867c174d476b9001d09720",
+      "bytes": 1424
+    },
+    "starter/model.js": {
+      "sha256": "131c5405f1897792e74ba0ca80896f93e7dee7fad8f7ebb299314aa42627eb72",
+      "bytes": 2304
+    },
+    "starter/style.css": {
+      "sha256": "f9707cf871690ab018ae73a600cd4175a6f3b883a94e5e35980888ac38e86cb0",
+      "bytes": 888
+    },
+    "starter/ui.js": {
+      "sha256": "bc8dd19fd856a1fefaf2e580e4447275c32ffbf0e5c8eaab45c498db7c58ae4c",
+      "bytes": 1143
+    },
+    "verify_package.py": {
+      "sha256": "2205b3067e13890d5f885f2d786ce29a0b652890ae3c57428744344abce28d9d",
+      "bytes": 1013
+    }
+  }
+}

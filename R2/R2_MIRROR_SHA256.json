@@ -1,0 +1,367 @@
+{
+  "version": "R2-mirror",
+  "state": "private candidate; not published",
+  "unchanged_R2_original": "75ba9480eda4b3735e1ca6d3c84a8a84f6965366d206f8c33a718ef5e65e2303",
+  "nested_zip_hashes": {
+    "ClearSpring-R2-Solver.zip": "ab2878c4541fa70a9bece108829e6bdd24ff07ede3204e9bef29dc41bf54a037",
+    "ClearSpring-R2-Evaluator.zip": "fa9f537ed9bf8dde23648d26137e4486786965c071acb243c26d2c20df17d3d0"
+  },
+  "file_count": 71,
+  "files": {
+    "ClearSpring-R2-Evaluator.zip": {
+      "sha256": "fa9f537ed9bf8dde23648d26137e4486786965c071acb243c26d2c20df17d3d0",
+      "bytes": 2155541,
+      "source": "exact outer R2 file"
+    },
+    "ClearSpring-R2-Solver.zip": {
+      "sha256": "ab2878c4541fa70a9bece108829e6bdd24ff07ede3204e9bef29dc41bf54a037",
+      "bytes": 13994,
+      "source": "exact outer R2 file"
+    },
+    "MIRROR_CHANGELOG.md": {
+      "sha256": "69ff8bcb0413fd83c45aa90d8db62f945111d12e4c9d090f23c4250f09fc7afb",
+      "bytes": 975,
+      "source": "new root mirror documentation"
+    },
+    "PACKAGE_INDEX.json": {
+      "sha256": "3ae70e59441f7070a375d9b7f5939a30b98b8f74142175793c452bf9d4e1a103",
+      "bytes": 724,
+      "source": "exact outer R2 file"
+    },
+    "README-FIRST.md": {
+      "sha256": "a14e885f25bfaadc81bec058bf54028901bc3125b10340ea9e792c43c0b2e1ef",
+      "bytes": 768,
+      "source": "exact outer R2 file"
+    },
+    "README.md": {
+      "sha256": "20225f41561badb3b3d77a77a91936f860229812453f4ace5b2eef63ad0ec70f",
+      "bytes": 5079,
+      "source": "new root mirror documentation"
+    },
+    "solver-task/ART-DIRECTION.md": {
+      "sha256": "ad8eabab8e3a944937d574d763de0028e0c9b9df8b944c954dd74dd38090c573",
+      "bytes": 600,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/brief.md": {
+      "sha256": "4522e9d6349b7903f2e5ce81171412dfd7e9ea1407d6c9da82aaa7d1c8421e13",
+      "bytes": 5782,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/LICENSE": {
+      "sha256": "e7df7fddd8254c7e652644153d310d8a4b7c4aeb3b243b6c2562caf99a93a3b2",
+      "bytes": 1008,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/MANIFEST_SHA256.json": {
+      "sha256": "0ae95d7d6332dd011b5bb491eb3ab5a1c3cbaf75923176076312aa164631ed00",
+      "bytes": 1930,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/ORIGINAL_REQUIREMENTS.md": {
+      "sha256": "5691339708ceefa95c8ca76454d293310e04b80e27b122b9d49071c409390b56",
+      "bytes": 2064,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/README.md": {
+      "sha256": "144b931e7371d16f5c628c5b5cf590e913505c6109bc2273947095ef3cd3f236",
+      "bytes": 716,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/RUN-SOLVER.md": {
+      "sha256": "144b931e7371d16f5c628c5b5cf590e913505c6109bc2273947095ef3cd3f236",
+      "bytes": 716,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/SOURCES.md": {
+      "sha256": "609d233d4bc18138a6de78e058a895bf98ee0f3f030388642f7ee36514f90e8e",
+      "bytes": 418,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/starter/index.html": {
+      "sha256": "101ade6b40015c1274306073a6465ec80b9827aea3c924eb371cc3a067ba07a1",
+      "bytes": 1411,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/starter/levels.js": {
+      "sha256": "79c029ff1557f7524f7dc3fee88c61d2b029a8c6c5e24fd2a2ff9893687f29f8",
+      "bytes": 633,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/starter/levels.json": {
+      "sha256": "1a4f16f9723de565976865e9737d98b0c972cf24f6867c174d476b9001d09720",
+      "bytes": 1424,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/starter/model.js": {
+      "sha256": "131c5405f1897792e74ba0ca80896f93e7dee7fad8f7ebb299314aa42627eb72",
+      "bytes": 2304,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/starter/style.css": {
+      "sha256": "f9707cf871690ab018ae73a600cd4175a6f3b883a94e5e35980888ac38e86cb0",
+      "bytes": 888,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/starter/ui.js": {
+      "sha256": "bc8dd19fd856a1fefaf2e580e4447275c32ffbf0e5c8eaab45c498db7c58ae4c",
+      "bytes": 1143,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "solver-task/verify_package.py": {
+      "sha256": "2205b3067e13890d5f885f2d786ce29a0b652890ae3c57428744344abce28d9d",
+      "bytes": 1013,
+      "source": "solver-task <- ClearSpring-R2-Solver.zip"
+    },
+    "teacher-evaluator/ACCEPTANCE_MAP.md": {
+      "sha256": "261dd00deb9f41dbbd61d90787c26b439da76f1fe41d9061959b36e2a887c532",
+      "bytes": 774,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/ART-DIRECTION.md": {
+      "sha256": "ad8eabab8e3a944937d574d763de0028e0c9b9df8b944c954dd74dd38090c573",
+      "bytes": 600,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/BID_REQUIREMENTS_EVALUATOR.md": {
+      "sha256": "b2e6a85106ee2edc35de144239ce672e31768ac7dc492f81e2ae9aba1ee5f8f4",
+      "bytes": 4282,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/brief.md": {
+      "sha256": "4522e9d6349b7903f2e5ce81171412dfd7e9ea1407d6c9da82aaa7d1c8421e13",
+      "bytes": 5782,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/CHANGELOG.md": {
+      "sha256": "db0c85b1cbccd743ca7ead1853764529cfe5ee5b6ae8ae41b8b964aa1791ce6f",
+      "bytes": 2104,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/AI_PLAY_TRACE.json": {
+      "sha256": "5c048f98cbb4fdcf6cf78d7d9e692cd24a8e4aa7b291fac97bb8b989eebf1e08",
+      "bytes": 16921,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/AI_SORT_EVENTS.csv": {
+      "sha256": "330e59ad6cb538b72b48eb2b631177fb30b18c64e67049140aa585f858645818",
+      "bytes": 801,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/ALTERNATE.json": {
+      "sha256": "bc2d1f02b0ec543b89a232f9abdafbe075e7bb405cac8b9a86075c52175eb02e",
+      "bytes": 13666,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/alternate_win.png": {
+      "sha256": "64edd5712ae3d77e639aacc19b1f485578f17443e6a99a3fb6e68224733c68a9",
+      "bytes": 348627,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/BROWSER.json": {
+      "sha256": "64e218a4a0e4dcee8b20e913cb6892bedc5bb6611a5c4f4c7244d354f4ccebc3",
+      "bytes": 85482,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/desktop_loss.png": {
+      "sha256": "bcea215b1a85075082e82035083f1544ca554ffda97419f9e2f7ff1315a69cf9",
+      "bytes": 350067,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/desktop_ranges.png": {
+      "sha256": "08a7c673034b72e604b447dc595cccb4f23013cb490c89e3fbd8ec85273f8e1d",
+      "bytes": 341855,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/desktop_win.png": {
+      "sha256": "5287fe984dda495f03b912bc7c7421df7e3dff87006abd27ef86d97aaa177038",
+      "bytes": 348375,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/DEVELOPER_RUN.md": {
+      "sha256": "447f8589f386b8f0942e26983de7269596f531051b2017c8acf3f04bb44afee5",
+      "bytes": 1296,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/keyboard_win.png": {
+      "sha256": "44a9324c36cae0264a7020cff74e9119cfcf67dc7a845e844ad1d3ef6631b907",
+      "bytes": 348226,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/mobile_board.png": {
+      "sha256": "71686652cedc3edf00f59b4c7096e451f7c132fd371ecb9ce655d902fc794e2f",
+      "bytes": 128489,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/mobile_touch.png": {
+      "sha256": "186a559d6bd95ae69a864366cb2e148190757c7169e90d845ee09231441506d3",
+      "bytes": 165139,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/NEGATIVE.json": {
+      "sha256": "59f7b4e7962fe9279099f2f6f51539bed5ef2f4492388d6c71f47e31c603594d",
+      "bytes": 20828,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/REFERENCE.json": {
+      "sha256": "9688671f644b379d477a4ec70beaea482e21bf123a3b43311cebdda121eeb4cb",
+      "bytes": 13661,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/STARTER-REJECTED.json": {
+      "sha256": "22a1e23defbafd95f24587169b7a37fbf5d63eed1a4103f668f3e1dcc9dcba14",
+      "bytes": 11471,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/evidence/tests_html.png": {
+      "sha256": "e660fb671f0c6343082acc0e0662f77e0070fe5614a0efc1460776c4e71abcc6",
+      "bytes": 63443,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/grader/alternate.cjs": {
+      "sha256": "013b9ba4bb8c31a9b11055b75088078ca2e50c484ff142c7f7e308116bd010df",
+      "bytes": 6446,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/grader/browser.cjs": {
+      "sha256": "5af9d3f19b51cc71f342c6768b46056f92e58634a01351def5f07c01e2a369fb",
+      "bytes": 8848,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/grader/chrome_cdp.cjs": {
+      "sha256": "36be65d73396afa5ee20b029266cb2fe5d95d7b8f25b50eddbbc0d7b0c8c4090",
+      "bytes": 5730,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/grader/negative.cjs": {
+      "sha256": "a18e59f1c1eef13f7bbc0c61e817acd7280e160f34a3883076ee631d36ab553f",
+      "bytes": 2326,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/grader/verify.cjs": {
+      "sha256": "0fbd873da96df4141c2af20d4f69b24affc7bd94138d6ac3218db5afe1ea2ac6",
+      "bytes": 834,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/LICENSE": {
+      "sha256": "e7df7fddd8254c7e652644153d310d8a4b7c4aeb3b243b6c2562caf99a93a3b2",
+      "bytes": 1008,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/MANIFEST_SHA256.json": {
+      "sha256": "d03bb43657583be57ba9391ace6a38badef6e776ad7b9ebe42e487c426a82337",
+      "bytes": 6901,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/model-tests.js": {
+      "sha256": "91d9db70efd3678e683fa97d26a2d67ae293f296696993c5023a01bf86ed9fbc",
+      "bytes": 12275,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/ORIGINAL_REQUIREMENTS.md": {
+      "sha256": "5691339708ceefa95c8ca76454d293310e04b80e27b122b9d49071c409390b56",
+      "bytes": 2064,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/playtest.md": {
+      "sha256": "c08ef9f363793f10e679d55992ea85a6adc85ebbd3ecfb0ae030319383b06baa",
+      "bytes": 2437,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/README.md": {
+      "sha256": "c0d2088433725c90760711acd4e03fbd7af0a6569c15ceb112f10c552e71686b",
+      "bytes": 1692,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/RUN-SOLVER.md": {
+      "sha256": "144b931e7371d16f5c628c5b5cf590e913505c6109bc2273947095ef3cd3f236",
+      "bytes": 716,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/RUN.md": {
+      "sha256": "c0d2088433725c90760711acd4e03fbd7af0a6569c15ceb112f10c552e71686b",
+      "bytes": 1692,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/solution/index.html": {
+      "sha256": "7df178f3bf55a5f4ca46dbc0afe55d05ce004a7216d1b292765bb8320f5a2da9",
+      "bytes": 6642,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/solution/levels.js": {
+      "sha256": "79c029ff1557f7524f7dc3fee88c61d2b029a8c6c5e24fd2a2ff9893687f29f8",
+      "bytes": 633,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/solution/levels.json": {
+      "sha256": "1a4f16f9723de565976865e9737d98b0c972cf24f6867c174d476b9001d09720",
+      "bytes": 1424,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/solution/model.js": {
+      "sha256": "f3dbcf66b0f4233951a2a42b16e6ef11bc5e6c35b430a673f0206130971dc841",
+      "bytes": 8519,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/solution/style.css": {
+      "sha256": "32dddd3fc4b31d638196a54eacdc50d18eacc26f93ffb041a79c730cbfbe8124",
+      "bytes": 10706,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/solution/ui.js": {
+      "sha256": "52c3bbdddd5c456773d736c77df24c8c5223020947384cfbe988b7ed2aea7f11",
+      "bytes": 18160,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/SOURCES.md": {
+      "sha256": "7f65f41000a90599cf86d85264faa12fa414a45b05ac2845667b9bb959600378",
+      "bytes": 1244,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/starter/index.html": {
+      "sha256": "101ade6b40015c1274306073a6465ec80b9827aea3c924eb371cc3a067ba07a1",
+      "bytes": 1411,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/starter/levels.js": {
+      "sha256": "79c029ff1557f7524f7dc3fee88c61d2b029a8c6c5e24fd2a2ff9893687f29f8",
+      "bytes": 633,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/starter/levels.json": {
+      "sha256": "1a4f16f9723de565976865e9737d98b0c972cf24f6867c174d476b9001d09720",
+      "bytes": 1424,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/starter/model.js": {
+      "sha256": "131c5405f1897792e74ba0ca80896f93e7dee7fad8f7ebb299314aa42627eb72",
+      "bytes": 2304,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/starter/style.css": {
+      "sha256": "f9707cf871690ab018ae73a600cd4175a6f3b883a94e5e35980888ac38e86cb0",
+      "bytes": 888,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/starter/ui.js": {
+      "sha256": "bc8dd19fd856a1fefaf2e580e4447275c32ffbf0e5c8eaab45c498db7c58ae4c",
+      "bytes": 1143,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/tests.html": {
+      "sha256": "a5981c568fb6388f9770b76aeb866c62ed6b55fd7b79550dd0b8d64c0839783a",
+      "bytes": 1287,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/traceability.csv": {
+      "sha256": "72bc3fff6b791485eca2b6b2c19331d9b0fb2a97d876b6442efa9767a3e459cb",
+      "bytes": 6661,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    },
+    "teacher-evaluator/verify_package.py": {
+      "sha256": "2205b3067e13890d5f885f2d786ce29a0b652890ae3c57428744344abce28d9d",
+      "bytes": 1013,
+      "source": "teacher-evaluator <- ClearSpring-R2-Evaluator.zip"
+    }
+  }
+}

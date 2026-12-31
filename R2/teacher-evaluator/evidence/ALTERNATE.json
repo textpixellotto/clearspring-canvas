@@ -1,0 +1,860 @@
+{
+  "target": "alternate.cjs",
+  "sha256": "013b9ba4bb8c31a9b11055b75088078ca2e50c484ff142c7f7e308116bd010df",
+  "pass": true,
+  "passed": 31,
+  "total": 31,
+  "rows": [
+    {
+      "id": "R1/P01",
+      "title": "曼哈顿站位精确覆盖矩阵及排除端点",
+      "expected": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        false,
+        false,
+        false
+      ],
+      "actual": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          6,
+          7,
+          8
+        ],
+        false,
+        false,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "id": "R1/P01",
+      "title": "级别与坐标实际筛选：不属于本站范围不分流",
+      "expected": [
+        1,
+        6,
+        null
+      ],
+      "actual": [
+        1,
+        6,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "id": "R1/P02",
+      "title": "FIFO先生成tick，平手唯一ID，非颜色/站外排除",
+      "expected": 2,
+      "actual": 2,
+      "pass": true
+    },
+    {
+      "id": "R1/P02",
+      "title": "重叠站同刻排序只发生一次，P2优先P3",
+      "expected": [
+        "P2",
+        1
+      ],
+      "actual": [
+        "P2",
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "R1/P03",
+      "title": "基本站t1后t2禁用、t3可用；升级t2可用",
+      "expected": [
+        false,
+        true,
+        true
+      ],
+      "actual": [
+        false,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R1/P03",
+      "title": "真实排序后冷却及波间升级",
+      "expected": [
+        3,
+        1,
+        12
+      ],
+      "actual": [
+        3,
+        1,
+        12
+      ],
+      "pass": true
+    },
+    {
+      "id": "R1/P04",
+      "title": "无效坐标/色、重复建造、余额不足原子不可变",
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R1/P04",
+      "title": "波运行期间禁止建造及升级，暂停状态亦禁止",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R2/W01",
+      "title": "原始波次与序列，4/6/12",
+      "expected": [
+        [
+          "0B",
+          "2A",
+          "4B",
+          "6A"
+        ],
+        [
+          "0B",
+          "1B",
+          "2B",
+          "4A",
+          "6A",
+          "8A"
+        ],
+        [
+          "0A",
+          "1A",
+          "2A",
+          "3A",
+          "4A",
+          "5A",
+          "6B",
+          "7B",
+          "8B",
+          "9B",
+          "10B",
+          "11B"
+        ]
+      ],
+      "actual": [
+        [
+          "0B",
+          "2A",
+          "4B",
+          "6A"
+        ],
+        [
+          "0B",
+          "1B",
+          "2B",
+          "4A",
+          "6A",
+          "8A"
+        ],
+        [
+          "0A",
+          "1A",
+          "2A",
+          "3A",
+          "4A",
+          "5A",
+          "6B",
+          "7B",
+          "8B",
+          "9B",
+          "10B",
+          "11B"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "id": "R2/W01",
+      "title": "启动t0生成并推进至x1，未清空禁止下一波",
+      "expected": [
+        0,
+        1,
+        1,
+        0,
+        true
+      ],
+      "actual": [
+        0,
+        1,
+        1,
+        0,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R2/W01",
+      "title": "跨波所有站重新可用（含未升级站）",
+      "expected": [
+        10,
+        10,
+        10
+      ],
+      "actual": [
+        10,
+        10,
+        10
+      ],
+      "pass": true
+    },
+    {
+      "id": "R2/W01",
+      "title": "未分流者每tick进一步、到x9泄漏且唯一",
+      "expected": [
+        8,
+        9,
+        2,
+        1
+      ],
+      "actual": [
+        8,
+        9,
+        2,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "R2/W02",
+      "title": "无站败局：三次漏、冻结未来，失败事件一次",
+      "expected": [
+        "lost",
+        3,
+        0,
+        1,
+        true
+      ],
+      "actual": [
+        "lost",
+        3,
+        0,
+        1,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R2/W03",
+      "title": "终局唯一成功、锁定，清空全波",
+      "expected": [
+        1,
+        0,
+        3,
+        true
+      ],
+      "actual": [
+        1,
+        0,
+        3,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R3/E01",
+      "title": "官方黄金路线每波实际分流时刻（色/格/站位）",
+      "expected": [
+        [
+          [
+            "1B",
+            1,
+            "P1"
+          ],
+          [
+            "5B",
+            1,
+            "P1"
+          ],
+          [
+            "6A",
+            4,
+            "P2"
+          ],
+          [
+            "10A",
+            4,
+            "P2"
+          ]
+        ],
+        [
+          [
+            "1B",
+            1,
+            "P1"
+          ],
+          [
+            "2B",
+            1,
+            "P1"
+          ],
+          [
+            "3B",
+            1,
+            "P1"
+          ],
+          [
+            "8A",
+            4,
+            "P2"
+          ],
+          [
+            "10A",
+            4,
+            "P2"
+          ],
+          [
+            "12A",
+            4,
+            "P2"
+          ]
+        ],
+        [
+          [
+            "4A",
+            4,
+            "P2"
+          ],
+          [
+            "5A",
+            4,
+            "P2"
+          ],
+          [
+            "6A",
+            4,
+            "P2"
+          ],
+          [
+            "7B",
+            1,
+            "P1"
+          ],
+          [
+            "7A",
+            4,
+            "P2"
+          ],
+          [
+            "8B",
+            1,
+            "P1"
+          ],
+          [
+            "8A",
+            4,
+            "P2"
+          ],
+          [
+            "9B",
+            1,
+            "P1"
+          ],
+          [
+            "9A",
+            4,
+            "P2"
+          ],
+          [
+            "10B",
+            1,
+            "P1"
+          ],
+          [
+            "11B",
+            1,
+            "P1"
+          ],
+          [
+            "12B",
+            1,
+            "P1"
+          ]
+        ]
+      ],
+      "actual": [
+        [
+          [
+            "1B",
+            1,
+            "P1"
+          ],
+          [
+            "5B",
+            1,
+            "P1"
+          ],
+          [
+            "6A",
+            4,
+            "P2"
+          ],
+          [
+            "10A",
+            4,
+            "P2"
+          ]
+        ],
+        [
+          [
+            "1B",
+            1,
+            "P1"
+          ],
+          [
+            "2B",
+            1,
+            "P1"
+          ],
+          [
+            "3B",
+            1,
+            "P1"
+          ],
+          [
+            "8A",
+            4,
+            "P2"
+          ],
+          [
+            "10A",
+            4,
+            "P2"
+          ],
+          [
+            "12A",
+            4,
+            "P2"
+          ]
+        ],
+        [
+          [
+            "4A",
+            4,
+            "P2"
+          ],
+          [
+            "5A",
+            4,
+            "P2"
+          ],
+          [
+            "6A",
+            4,
+            "P2"
+          ],
+          [
+            "7B",
+            1,
+            "P1"
+          ],
+          [
+            "7A",
+            4,
+            "P2"
+          ],
+          [
+            "8B",
+            1,
+            "P1"
+          ],
+          [
+            "8A",
+            4,
+            "P2"
+          ],
+          [
+            "9B",
+            1,
+            "P1"
+          ],
+          [
+            "9A",
+            4,
+            "P2"
+          ],
+          [
+            "10B",
+            1,
+            "P1"
+          ],
+          [
+            "11B",
+            1,
+            "P1"
+          ],
+          [
+            "12B",
+            1,
+            "P1"
+          ]
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "id": "R3/E01",
+      "title": "原承诺最终22分流、0漏、清晰3、余16、波3",
+      "expected": [
+        "won",
+        22,
+        22,
+        0,
+        3,
+        16,
+        3
+      ],
+      "actual": [
+        "won",
+        22,
+        22,
+        0,
+        3,
+        16,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "id": "R3/E01",
+      "title": "实际所有动作各步计数预算守恒，分流ID唯一",
+      "expected": [
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R3/E02",
+      "title": "相同投入同色一一建站、迁至P2/P3改变真实分流格和tick",
+      "expected": [
+        8,
+        6,
+        8,
+        6,
+        1,
+        1,
+        4,
+        4,
+        22,
+        22
+      ],
+      "actual": [
+        8,
+        6,
+        8,
+        6,
+        1,
+        1,
+        4,
+        4,
+        22,
+        22
+      ],
+      "pass": true
+    },
+    {
+      "id": "R3/E02",
+      "title": "不当布置与不升级：同输入仍真实失败",
+      "expected": [
+        "lost",
+        3,
+        0
+      ],
+      "actual": [
+        "lost",
+        3,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "id": "R4/T01",
+      "title": "暂停TICK冻结、STEP一格、重放同态、RESET复原",
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R1/P01",
+      "title": "新生x0不分流、每站最大速率一颗/tick",
+      "expected": [
+        0,
+        1,
+        1
+      ],
+      "actual": [
+        0,
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "R1/P02",
+      "title": "两座同色站不会重复处理唯一珠",
+      "expected": [
+        1,
+        1
+      ],
+      "actual": [
+        1,
+        1
+      ],
+      "pass": true
+    },
+    {
+      "id": "R1/P03",
+      "title": "升级费用、上限和实际冷却不篡改已设deadline",
+      "expected": [
+        1,
+        2,
+        1,
+        true
+      ],
+      "actual": [
+        1,
+        2,
+        1,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R1/P04",
+      "title": "空槽升级、非法动作/无效状态、重复升级正确拒绝",
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R2/W01",
+      "title": "第一二波分别4/10累计、点数与波门槛精确",
+      "expected": [
+        [
+          4,
+          4,
+          0,
+          10,
+          1
+        ],
+        [
+          10,
+          7,
+          0,
+          22,
+          2
+        ]
+      ],
+      "actual": [
+        [
+          4,
+          4,
+          0,
+          10,
+          1
+        ],
+        [
+          10,
+          7,
+          0,
+          22,
+          2
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "id": "R2/W01",
+      "title": "未来生成尚未完成时即使活动珠为空亦不能提前过波",
+      "expected": [
+        false,
+        0,
+        "running"
+      ],
+      "actual": [
+        false,
+        0,
+        "running"
+      ],
+      "pass": true
+    },
+    {
+      "id": "R2/W02",
+      "title": "真实失败只计三次，剩余活动珠保持原样、不会继续",
+      "expected": [
+        12,
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        true
+      ],
+      "actual": [
+        12,
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ],
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R2/W03",
+      "title": "非完美成功路径可保留一格清晰度，守恒成立",
+      "expected": [
+        "won",
+        22,
+        20,
+        2,
+        1,
+        17,
+        3
+      ],
+      "actual": [
+        "won",
+        22,
+        20,
+        2,
+        1,
+        17,
+        3
+      ],
+      "pass": true
+    },
+    {
+      "id": "R4/T01",
+      "title": "未处在运行/暂停阶段时拒绝时间动作，成功重置可重试",
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R4/T01",
+      "title": "snapshot深复制、无效输入和成功结果可确定性重放",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "R4/T01",
+      "title": "固定种子200次混合动作守恒、拒绝原子、重放一致",
+      "expected": [
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true
+      ],
+      "pass": true
+    }
+  ]
+}
