@@ -1,0 +1,2 @@
+# Solver 来源
+brief.md、ART-DIRECTION.md 和 starter/ 均为本项目原创AI辅助创作。levels.js 与 levels.json 为虚构公开输入。starter保留同题原版样式及未实现骨架，修订为正式题目的10格公开输入。ORIGINAL_REQUIREMENTS.md 是公开平台要求留档。不嵌入第三方图片或外部软件，无音乐、个人信息、凭证或实际行业技术。授权适用 LICENSE。

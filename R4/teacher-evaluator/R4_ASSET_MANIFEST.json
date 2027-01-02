@@ -1,0 +1,29 @@
+[
+  {
+    "version": "R4",
+    "category": "SCENE+MOTION+UI",
+    "path": "solution/ui.js",
+    "source": "Original project authored vector code, AI-assisted, no external asset",
+    "license": "LICENSE (held rights only, training/evaluation/adaptation/redistribution)",
+    "bytes": 31986,
+    "sha256": "97eddcc0657aa4e6667f28c750362ad6a8fcfee70188f45b1137f829508907da"
+  },
+  {
+    "version": "R4",
+    "category": "UI",
+    "path": "solution/style.css",
+    "source": "Original project authored vector code, AI-assisted, no external asset",
+    "license": "LICENSE (held rights only, training/evaluation/adaptation/redistribution)",
+    "bytes": 17995,
+    "sha256": "e5fc144fdd8f621c33a273299d29ece0bab3aafa26ec579983fb2fd07530d459"
+  },
+  {
+    "version": "R4",
+    "category": "UI",
+    "path": "solution/index.html",
+    "source": "Original project authored vector code, AI-assisted, no external asset",
+    "license": "LICENSE (held rights only, training/evaluation/adaptation/redistribution)",
+    "bytes": 6956,
+    "sha256": "dfacf9bbad531561ba5752979b3c62bfc4b0170cb8a7951881b6ac0bddb224d1"
+  }
+]

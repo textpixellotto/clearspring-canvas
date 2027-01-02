@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark"><title>清泉滤阵 · ClearSpring Defense</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="mast">
+    <div class="brand"><div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div><p class="eyebrow">ORIGINAL OFFLINE CANVAS TOWER DEFENSE</p><h1>清泉滤阵 <small>ClearSpring Defense</small></h1></div></div>
+    <div class="tag"><span class="light-dot"></span> 离线 · 原生 Canvas 2D</div>
+  </header>
+  <section class="intro">
+    <div><p class="eyebrow">PAPER GARDEN / 防线任务</p><h2>清泉守护者</h2>
+    <p class="lede">建站、升级、分流纸珠，守护出口核心。每波之后再布置策略。</p></div>
+    <div class="goal-chip"><strong>3 波</strong><span>22 颗纸珠 · 清晰度 3</span></div>
+  </section>
+  <section class="stats" aria-label="当前状态">
+    <div class="stat"><span>POINTS / 点数</span><strong id="points">—</strong><small>建造 4 · 升级 3</small></div>
+    <div class="stat"><span>CLARITY / 清晰度</span><strong id="clarity">—</strong><div class="meter" id="clarity-meter" aria-hidden="true"><i></i><i></i><i></i></div></div>
+    <div class="stat"><span>WAVE / 波次</span><strong id="wave">—</strong><small id="wave-sub">准备中</small></div>
+    <div class="stat"><span>TICK / 节拍</span><strong id="tick">—</strong><small id="phase-text">准备中</small></div>
+  </section>
+  <div class="workspace">
+    <section class="board-card" aria-label="纸珠轨道">
+      <div class="card-heading"><div><p class="eyebrow">CLEARSPRING / 风景防线</p><h3>纸艺山谷 · 十格防线</h3></div>
+        <div id="phase-pill" class="phase-pill">等待初始化</div></div>
+      <div class="field-top"><div class="wave-rail" id="wave-rail" aria-label="三波进度"></div><div class="progress-rail" id="progress-rail"><span id="progress-label">0 / 22 已分流</span></div></div>
+      <p id="wave-preview" class="notice wave-brief" aria-live="polite">等待波次。</p>
+      <div class="canvas-wrap">
+        <canvas id="board" width="960" height="390" tabindex="0" aria-label="十格纸珠通道。x0为入口，x9为出口清晰核心。站点P1(2,1)、P2(5,1)、P3(7,1)，键盘1至3选择。"></canvas>
+        <p class="canvas-fallback" id="fallback" hidden>核心程序尚未实现。请依照任务接口完成后重新打开页面。</p>
+      </div>
+      <div class="legend"><span><i class="shape a"></i> A 型 · 圆形</span><span><i class="shape b"></i> B 型 · 菱形</span><span><i class="shape ready"></i> 可排序</span><span><i class="shape cool"></i> 冷却中</span></div>
+      <div class="controls-strip">
+        <div class="play-buttons"><button id="start-btn" class="button primary" type="button">开始本波</button><button id="play-btn" class="button" type="button">自动播放</button><button id="tick-btn" class="button" type="button">单 Tick</button></div>
+        <div class="utility-buttons"><button id="replay-btn" class="button ghost" type="button">重放</button><button id="reset-btn" class="button ghost" type="button">重置</button></div>
+      </div>
+      <p id="notice" class="notice" role="status" aria-live="polite">准备中。</p>
+    </section>
+    <aside class="side-card" aria-label="排序站控制">
+      <div class="card-heading"><div><p class="eyebrow">PLAN / 站点部署</p><h3>站位规划</h3></div><span class="cost-badge">仅规划时可施工</span></div>
+      <div class="station-buttons" role="group" aria-label="选择站位">
+        <button id="station-1" type="button" class="station-select" data-station="1" aria-pressed="true"><strong>P1</strong><small>空</small></button>
+        <button id="station-2" type="button" class="station-select" data-station="2" aria-pressed="false"><strong>P2</strong><small>空</small></button>
+        <button id="station-3" type="button" class="station-select" data-station="3" aria-pressed="false"><strong>P3</strong><small>空</small></button>
+      </div>
+      <div class="coach" id="coach" aria-live="polite">选择地图站位，建设A圆站或B菱站</div>
+      <div class="selected-panel"><strong id="selected-label">P1 · 已选择</strong><p id="selected-info">选择空站位，再建设对应A或B型排序站。</p></div>
+      <div class="build-options">
+        <button id="build-a" class="build-button a-button" type="button"><span class="shape a"></span><span><strong>建设 A</strong><small>圆形 · 4 点</small></span></button>
+        <button id="build-b" class="build-button b-button" type="button"><span class="shape b"></span><span><strong>建设 B</strong><small>菱形 · 4 点</small></span></button>
+      </div>
+      <button id="upgrade-btn" type="button" class="upgrade-button"><span>升级选中站位</span><strong>3 点</strong></button>
+      <div class="rule-note"><span>↻</span><div><strong>冷却规则</strong><p>曼哈顿半径2：P1覆盖x1–3、P2覆盖x4–6、P3覆盖x6–8。基础2 tick，升级1 tick；同色且FIFO。</p></div></div>
+      <div class="shortcut"><h4>键盘</h4><dl><dt><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd></dt><dd>选择 P1 / P2 / P3</dd><dt><kbd>A</kbd><kbd>B</kbd><kbd>U</kbd></dt><dd>建设 A / B · 升级</dd><dt><kbd>N</kbd><kbd>Space</kbd></dt><dd>开始本波 · 播放/暂停</dd><dt><kbd>→</kbd><kbd>T</kbd></dt><dd>单 Tick</dd><dt><kbd>P</kbd><kbd>R</kbd></dt><dd>重放 · 重置</dd></dl></div>
+    </aside>
+  </div>
+  <section class="ledger-card">
+    <div class="card-heading"><div><p class="eyebrow">AUDIT / 运行记录</p><h3>流程账本</h3></div><p class="ledger-note">生成 = 活动 + 排序 + 泄漏</p></div>
+    <div class="counts" aria-label="流程数量">
+      <div><small>生成</small><strong id="generated">0</strong></div><div><small>活动</small><strong id="active">0</strong></div><div><small>已排序</small><strong id="sorted">0</strong></div><div><small>泄漏</small><strong id="leaked">0</strong></div>
+    </div>
+    <div class="log-wrap"><table><thead><tr><th scope="col">波次</th><th scope="col">Tick</th><th scope="col">事件</th><th scope="col">纸珠 / 站位</th></tr></thead><tbody id="log-body"><tr><td colspan="4">暂无事件</td></tr></tbody></table></div>
+    <p class="foot-note">所有排序、费用、冷却、波次与结算均由同一个确定性规则核心执行。重放只复现你刚才的操作，不是另一套规则。</p>
+  </section>
+  <footer><span>清泉滤阵 / 原创抽象纸珠排序模拟</span><span>LOCAL · NO NETWORK · NO AUDIO</span></footer>
+</main>
+<script src="levels.js"></script><script src="model.js"></script><script src="ui.js"></script>
+</body></html>
+
+

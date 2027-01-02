@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>清泉滤阵｜未完成的起始工程</title><link rel="stylesheet" href="style.css"></head>
+<body><main><header><p class="tag">B2 • STARTER / 起始工程</p><h1>清泉滤阵</h1><p>这是未完成骨架：请依据 brief.md 自行实现原生 Canvas、10格防守路线、建站范围及可玩操作。</p></header>
+<div class="screen"><canvas id="board" width="880" height="300" tabindex="0" aria-label="等待实现的十格纸珠防守路线"></canvas></div>
+<section><h2>公共动作接口（未实现）</h2><div class="buttons">
+<label>站位<select id="slot"><option>P1</option><option>P2</option><option>P3</option></select></label>
+<label>纸珠<select id="color"><option value="A">A · 圆</option><option value="B">B · 菱</option></select></label>
+<button data-act="BUILD">建设</button><button data-act="UPGRADE">升级</button><button data-act="START_WAVE">开始一波</button>
+<button data-act="PAUSE">暂停</button><button data-act="RESUME">继续</button><button data-act="STEP">单步</button><button data-act="RESET">重置</button>
+</div><output id="notice" aria-live="polite">NOT_IMPLEMENTED / 任务骨架</output></section>
+</main><script src="levels.js"></script><script src="model.js"></script><script src="ui.js"></script></body></html>

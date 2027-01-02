@@ -1,0 +1,189 @@
+{
+  "scope": "Actual same-tick classified bead motion captured from R4 final Canvas, core event unchanged",
+  "frames": [
+    {
+      "file": "sort_motion_00.png",
+      "sha256": "74e4e2ace976bfe514c44ebc10ee91aef90902d9af95d1fc07ce2e46fd610ac4",
+      "elapsedMs": 22,
+      "sort": {
+        "type": "sort",
+        "wave": 1,
+        "localTick": 1,
+        "globalTick": 1,
+        "id": 1,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 0,
+        "x": 1,
+        "slot": "P1",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 3,
+        "pointsAfter": 1
+      },
+      "sorted": 1,
+      "points": 1
+    },
+    {
+      "file": "sort_motion_01.png",
+      "sha256": "0f5ccecceae562c9cccb1c1bcf2970a39aff34f79f733a6895acb5832f28ce2b",
+      "elapsedMs": 72,
+      "sort": {
+        "type": "sort",
+        "wave": 1,
+        "localTick": 1,
+        "globalTick": 1,
+        "id": 1,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 0,
+        "x": 1,
+        "slot": "P1",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 3,
+        "pointsAfter": 1
+      },
+      "sorted": 1,
+      "points": 1
+    },
+    {
+      "file": "sort_motion_02.png",
+      "sha256": "02d01812329ed637f08336f27718b0ec0b2315e14c9928a2f8d5f644b86d98c1",
+      "elapsedMs": 131,
+      "sort": {
+        "type": "sort",
+        "wave": 1,
+        "localTick": 1,
+        "globalTick": 1,
+        "id": 1,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 0,
+        "x": 1,
+        "slot": "P1",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 3,
+        "pointsAfter": 1
+      },
+      "sorted": 1,
+      "points": 1
+    },
+    {
+      "file": "sort_motion_03.png",
+      "sha256": "1d9acb3b3eceba76bb777ed8cc6820a793aacaeb9e2c97b6daa9adf58c4640d4",
+      "elapsedMs": 194,
+      "sort": {
+        "type": "sort",
+        "wave": 1,
+        "localTick": 1,
+        "globalTick": 1,
+        "id": 1,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 0,
+        "x": 1,
+        "slot": "P1",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 3,
+        "pointsAfter": 1
+      },
+      "sorted": 1,
+      "points": 1
+    },
+    {
+      "file": "sort_motion_04.png",
+      "sha256": "b453bb98af2fb2fe8be0dac94f726d16f3270a75c4071b5307ed23c44e1e460c",
+      "elapsedMs": 257,
+      "sort": {
+        "type": "sort",
+        "wave": 1,
+        "localTick": 1,
+        "globalTick": 1,
+        "id": 1,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 0,
+        "x": 1,
+        "slot": "P1",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 3,
+        "pointsAfter": 1
+      },
+      "sorted": 1,
+      "points": 1
+    },
+    {
+      "file": "sort_motion_05.png",
+      "sha256": "7e5e2402ec1dafd05a39c8ec0de55612bd6524079b16256b70a161e43f32e9f5",
+      "elapsedMs": 320,
+      "sort": {
+        "type": "sort",
+        "wave": 1,
+        "localTick": 1,
+        "globalTick": 1,
+        "id": 1,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 0,
+        "x": 1,
+        "slot": "P1",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 3,
+        "pointsAfter": 1
+      },
+      "sorted": 1,
+      "points": 1
+    },
+    {
+      "file": "sort_motion_06.png",
+      "sha256": "22ce338d0c2316be766e29413fae8b6f8f1e424739a4a3835b131491044bff61",
+      "elapsedMs": 382,
+      "sort": {
+        "type": "sort",
+        "wave": 1,
+        "localTick": 1,
+        "globalTick": 1,
+        "id": 1,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 0,
+        "x": 1,
+        "slot": "P1",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 3,
+        "pointsAfter": 1
+      },
+      "sorted": 1,
+      "points": 1
+    },
+    {
+      "file": "sort_motion_07.png",
+      "sha256": "1c64ee96ca870fa8209fb688e209d551918ce35f9233f972856a9b853a8f4eaf",
+      "elapsedMs": 444,
+      "sort": {
+        "type": "sort",
+        "wave": 1,
+        "localTick": 1,
+        "globalTick": 1,
+        "id": 1,
+        "color": "B",
+        "spawnLocal": 0,
+        "spawnTick": 0,
+        "x": 1,
+        "slot": "P1",
+        "level": 1,
+        "cooldown": 2,
+        "nextReady": 3,
+        "pointsAfter": 1
+      },
+      "sorted": 1,
+      "points": 1
+    }
+  ]
+}

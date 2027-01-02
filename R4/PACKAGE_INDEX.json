@@ -1,0 +1,29 @@
+{
+  "state": "private R4 candidate, not submitted",
+  "r2_rule_baseline_pin": "f5eb58d3d1d3b6c845e563914a4867ddc2be787b",
+  "r3_frozen_sha256": "15b9451ff37a515ba4bd126df13f601a48341eb7bfce7238a9481b10dcb4cac5",
+  "zip_files": [
+    {
+      "filename": "ClearSpring-R2-Solver.zip",
+      "bytes": 13994,
+      "sha256": "ab2878c4541fa70a9bece108829e6bdd24ff07ede3204e9bef29dc41bf54a037",
+      "files": 15
+    },
+    {
+      "filename": "ClearSpring-R4-Evaluator.zip",
+      "bytes": 9969991,
+      "sha256": "a1561886a2de7f2e83eca6aba17ef649950169b775b8ff1621f9ee9d0817136b",
+      "files": 87
+    }
+  ],
+  "tests": {
+    "reference": "31/31",
+    "alternate": "31/31",
+    "starter": "2/31 expected rejected",
+    "negative": "9/9",
+    "windows_chrome": "10/10",
+    "first_minute": "8/8",
+    "classified_same_tick_frames": 8
+  },
+  "evaluator_manifest_entries": 86
+}

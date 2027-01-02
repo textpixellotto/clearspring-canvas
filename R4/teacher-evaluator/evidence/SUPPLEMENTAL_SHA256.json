@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "solution/index.html": "dfacf9bbad531561ba5752979b3c62bfc4b0170cb8a7951881b6ac0bddb224d1",
+    "solution/ui.js": "97eddcc0657aa4e6667f28c750362ad6a8fcfee70188f45b1137f829508907da",
+    "solution/model.js": "f3dbcf66b0f4233951a2a42b16e6ef11bc5e6c35b430a673f0206130971dc841",
+    "solution/levels.js": "79c029ff1557f7524f7dc3fee88c61d2b029a8c6c5e24fd2a2ff9893687f29f8",
+    "solution/style.css": "e5fc144fdd8f621c33a273299d29ece0bab3aafa26ec579983fb2fd07530d459",
+    "tests.html": "a5981c568fb6388f9770b76aeb866c62ed6b55fd7b79550dd0b8d64c0839783a",
+    "model-tests.js": "91d9db70efd3678e683fa97d26a2d67ae293f296696993c5023a01bf86ed9fbc"
+  },
+  "files": {
+    "desktop_planning.png": "91d97ed1cd7e32d719b7d43198fadd7811471cf1eb086903cb6168ecfe2613b6",
+    "desktop_wave_active.png": "ee73efad6ef4b16a0e5fd8311956b9a4e726ac0d1a8180ca9737d5dbb40ef1f9",
+    "desktop_sort_feedback.png": "e6cb0dd4015a0962e6b8b584a8409d341f12ff602b311821ad5349db6f3d1641"
+  }
+}

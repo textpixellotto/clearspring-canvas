@@ -1,0 +1,959 @@
+{
+  "scope": "developer-created fault controls; source hash unchanged",
+  "before": "f3dbcf66b0f4233951a2a42b16e6ef11bc5e6c35b430a673f0206130971dc841",
+  "after": "f3dbcf66b0f4233951a2a42b16e6ef11bc5e6c35b430a673f0206130971dc841",
+  "caught": 9,
+  "total": 9,
+  "results": [
+    {
+      "name": "shared-all-ranges",
+      "group": "R1/P01",
+      "caught": true,
+      "exit": 1,
+      "failed": [
+        {
+          "id": "R1/P01",
+          "title": "曼哈顿站位精确覆盖矩阵及排除端点",
+          "actual": [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            false,
+            false,
+            false
+          ]
+        },
+        {
+          "id": "R1/P01",
+          "title": "级别与坐标实际筛选：不属于本站范围不分流",
+          "actual": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "id": "R1/P02",
+          "title": "FIFO先生成tick，平手唯一ID，非颜色/站外排除",
+          "actual": 4
+        },
+        {
+          "id": "R1/P03",
+          "title": "真实排序后冷却及波间升级",
+          "actual": [
+            3,
+            1,
+            9
+          ]
+        },
+        {
+          "id": "R2/W01",
+          "title": "跨波所有站重新可用（含未升级站）",
+          "actual": [
+            7,
+            7,
+            7
+          ]
+        },
+        {
+          "id": "R3/E01",
+          "title": "官方黄金路线每波实际分流时刻（色/格/站位）",
+          "actual": [
+            [
+              [
+                "1B",
+                1,
+                "P1"
+              ],
+              [
+                "3A",
+                1,
+                "P2"
+              ],
+              [
+                "5B",
+                1,
+                "P1"
+              ],
+              [
+                "7A",
+                1,
+                "P2"
+              ]
+            ],
+            [
+              [
+                "1B",
+                1,
+                "P1"
+              ],
+              [
+                "2B",
+                1,
+                "P1"
+              ],
+              [
+                "3B",
+                1,
+                "P1"
+              ],
+              [
+                "5A",
+                1,
+                "P2"
+              ],
+              [
+                "7A",
+                1,
+                "P2"
+              ],
+              [
+                "9A",
+                1,
+                "P2"
+              ]
+            ],
+            [
+              [
+                "1A",
+                1,
+                "P2"
+              ],
+              [
+                "2A",
+                1,
+                "P2"
+              ],
+              [
+                "3A",
+                1,
+                "P2"
+              ],
+              [
+                "4A",
+                1,
+                "P2"
+              ],
+              [
+                "5A",
+                1,
+                "P2"
+              ],
+              [
+                "6A",
+                1,
+                "P2"
+              ],
+              [
+                "7B",
+                1,
+                "P1"
+              ],
+              [
+                "8B",
+                1,
+                "P1"
+              ],
+              [
+                "9B",
+                1,
+                "P1"
+              ],
+              [
+                "10B",
+                1,
+                "P1"
+              ],
+              [
+                "11B",
+                1,
+                "P1"
+              ],
+              [
+                "12B",
+                1,
+                "P1"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "R3/E02",
+          "title": "相同投入同色一一建站、迁至P2/P3改变真实分流格和tick",
+          "actual": [
+            8,
+            6,
+            8,
+            6,
+            1,
+            1,
+            1,
+            1,
+            22,
+            22
+          ]
+        },
+        {
+          "id": "R3/E02",
+          "title": "不当布置与不升级：同输入仍真实失败",
+          "actual": [
+            "won",
+            0,
+            3
+          ]
+        },
+        {
+          "id": "R2/W01",
+          "title": "第一二波分别4/10累计、点数与波门槛精确",
+          "actual": [
+            [
+              4,
+              4,
+              0,
+              7,
+              1
+            ],
+            [
+              10,
+              7,
+              0,
+              16,
+              2
+            ]
+          ]
+        },
+        {
+          "id": "R2/W03",
+          "title": "非完美成功路径可保留一格清晰度，守恒成立",
+          "actual": [
+            "won",
+            22,
+            22,
+            0,
+            3,
+            19,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ignore-range",
+      "group": "R1/P01",
+      "caught": true,
+      "exit": 1,
+      "failed": [
+        {
+          "id": "R1/P01",
+          "title": "级别与坐标实际筛选：不属于本站范围不分流",
+          "actual": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "id": "R1/P02",
+          "title": "FIFO先生成tick，平手唯一ID，非颜色/站外排除",
+          "actual": 4
+        },
+        {
+          "id": "R1/P03",
+          "title": "真实排序后冷却及波间升级",
+          "actual": [
+            2,
+            1,
+            8
+          ]
+        },
+        {
+          "id": "R2/W01",
+          "title": "跨波所有站重新可用（含未升级站）",
+          "actual": [
+            6,
+            8,
+            6
+          ]
+        },
+        {
+          "id": "R3/E01",
+          "title": "官方黄金路线每波实际分流时刻（色/格/站位）",
+          "actual": [
+            [
+              [
+                "0B",
+                0,
+                "P1"
+              ],
+              [
+                "2A",
+                0,
+                "P2"
+              ],
+              [
+                "4B",
+                0,
+                "P1"
+              ],
+              [
+                "6A",
+                0,
+                "P2"
+              ]
+            ],
+            [
+              [
+                "0B",
+                0,
+                "P1"
+              ],
+              [
+                "1B",
+                0,
+                "P1"
+              ],
+              [
+                "2B",
+                0,
+                "P1"
+              ],
+              [
+                "4A",
+                0,
+                "P2"
+              ],
+              [
+                "6A",
+                0,
+                "P2"
+              ],
+              [
+                "8A",
+                0,
+                "P2"
+              ]
+            ],
+            [
+              [
+                "0A",
+                0,
+                "P2"
+              ],
+              [
+                "1A",
+                0,
+                "P2"
+              ],
+              [
+                "2A",
+                0,
+                "P2"
+              ],
+              [
+                "3A",
+                0,
+                "P2"
+              ],
+              [
+                "4A",
+                0,
+                "P2"
+              ],
+              [
+                "5A",
+                0,
+                "P2"
+              ],
+              [
+                "6B",
+                0,
+                "P1"
+              ],
+              [
+                "7B",
+                0,
+                "P1"
+              ],
+              [
+                "8B",
+                0,
+                "P1"
+              ],
+              [
+                "9B",
+                0,
+                "P1"
+              ],
+              [
+                "10B",
+                0,
+                "P1"
+              ],
+              [
+                "11B",
+                0,
+                "P1"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "R3/E02",
+          "title": "相同投入同色一一建站、迁至P2/P3改变真实分流格和tick",
+          "actual": [
+            8,
+            6,
+            8,
+            6,
+            0,
+            0,
+            0,
+            0,
+            22,
+            22
+          ]
+        },
+        {
+          "id": "R3/E02",
+          "title": "不当布置与不升级：同输入仍真实失败",
+          "actual": [
+            "won",
+            0,
+            3
+          ]
+        },
+        {
+          "id": "R1/P01",
+          "title": "新生x0不分流、每站最大速率一颗/tick",
+          "actual": [
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "R2/W01",
+          "title": "第一二波分别4/10累计、点数与波门槛精确",
+          "actual": [
+            [
+              4,
+              4,
+              0,
+              6,
+              1
+            ],
+            [
+              10,
+              7,
+              0,
+              14,
+              2
+            ]
+          ]
+        },
+        {
+          "id": "R2/W03",
+          "title": "非完美成功路径可保留一格清晰度，守恒成立",
+          "actual": [
+            "won",
+            22,
+            22,
+            0,
+            3,
+            19,
+            3
+          ]
+        },
+        {
+          "id": "R4/T01",
+          "title": "snapshot深复制、无效输入和成功结果可确定性重放",
+          "actual": {
+            "error": "Cannot set properties of undefined (setting 'x')"
+          }
+        }
+      ]
+    },
+    {
+      "name": "ignore-color",
+      "group": "R1/P02",
+      "caught": true,
+      "exit": 1,
+      "failed": [
+        {
+          "id": "R1/P02",
+          "title": "FIFO先生成tick，平手唯一ID，非颜色/站外排除",
+          "actual": 3
+        },
+        {
+          "id": "R1/P03",
+          "title": "真实排序后冷却及波间升级",
+          "actual": [
+            3,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "R2/W01",
+          "title": "跨波所有站重新可用（含未升级站）",
+          "actual": [
+            7,
+            7,
+            7
+          ]
+        },
+        {
+          "id": "R3/E01",
+          "title": "官方黄金路线每波实际分流时刻（色/格/站位）",
+          "actual": [
+            [
+              [
+                "1B",
+                1,
+                "P1"
+              ],
+              [
+                "3A",
+                1,
+                "P1"
+              ],
+              [
+                "5B",
+                1,
+                "P1"
+              ],
+              [
+                "7A",
+                1,
+                "P1"
+              ]
+            ],
+            [
+              [
+                "1B",
+                1,
+                "P1"
+              ],
+              [
+                "2B",
+                1,
+                "P1"
+              ],
+              [
+                "3B",
+                1,
+                "P1"
+              ],
+              [
+                "5A",
+                1,
+                "P1"
+              ],
+              [
+                "7A",
+                1,
+                "P1"
+              ],
+              [
+                "9A",
+                1,
+                "P1"
+              ]
+            ],
+            [
+              [
+                "1A",
+                1,
+                "P1"
+              ],
+              [
+                "2A",
+                1,
+                "P1"
+              ],
+              [
+                "3A",
+                1,
+                "P1"
+              ],
+              [
+                "4A",
+                1,
+                "P1"
+              ],
+              [
+                "5A",
+                1,
+                "P1"
+              ],
+              [
+                "6A",
+                1,
+                "P1"
+              ],
+              [
+                "7B",
+                1,
+                "P1"
+              ],
+              [
+                "8B",
+                1,
+                "P1"
+              ],
+              [
+                "9B",
+                1,
+                "P1"
+              ],
+              [
+                "10B",
+                1,
+                "P1"
+              ],
+              [
+                "11B",
+                1,
+                "P1"
+              ],
+              [
+                "12B",
+                1,
+                "P1"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "R3/E02",
+          "title": "不当布置与不升级：同输入仍真实失败",
+          "actual": [
+            "won",
+            0,
+            3
+          ]
+        },
+        {
+          "id": "R2/W01",
+          "title": "第一二波分别4/10累计、点数与波门槛精确",
+          "actual": [
+            [
+              4,
+              4,
+              0,
+              7,
+              1
+            ],
+            [
+              10,
+              7,
+              0,
+              16,
+              2
+            ]
+          ]
+        },
+        {
+          "id": "R2/W03",
+          "title": "非完美成功路径可保留一格清晰度，守恒成立",
+          "actual": [
+            "won",
+            22,
+            22,
+            0,
+            3,
+            19,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "newest-first",
+      "group": "R1/P02",
+      "caught": true,
+      "exit": 1,
+      "failed": [
+        {
+          "id": "R1/P02",
+          "title": "FIFO先生成tick，平手唯一ID，非颜色/站外排除",
+          "actual": 1
+        }
+      ]
+    },
+    {
+      "name": "cooldown-early",
+      "group": "R1/P03",
+      "caught": true,
+      "exit": 1,
+      "failed": [
+        {
+          "id": "R1/P03",
+          "title": "基本站t1后t2禁用、t3可用；升级t2可用",
+          "actual": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "id": "R3/E02",
+          "title": "不当布置与不升级：同输入仍真实失败",
+          "actual": [
+            "won",
+            0,
+            3
+          ]
+        },
+        {
+          "id": "R2/W03",
+          "title": "非完美成功路径可保留一格清晰度，守恒成立",
+          "actual": [
+            "won",
+            22,
+            22,
+            0,
+            3,
+            19,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "no-wave-reset",
+      "group": "R2/W01",
+      "caught": true,
+      "exit": 1,
+      "failed": [
+        {
+          "id": "R2/W01",
+          "title": "跨波所有站重新可用（含未升级站）",
+          "actual": [
+            10,
+            7,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "name": "wrong-exit",
+      "group": "R2/W01",
+      "caught": true,
+      "exit": 1,
+      "failed": [
+        {
+          "id": "R2/W01",
+          "title": "未分流者每tick进一步、到x9泄漏且唯一",
+          "actual": {
+            "error": "Cannot read properties of undefined (reading 'x')"
+          }
+        },
+        {
+          "id": "R2/W02",
+          "title": "真实失败只计三次，剩余活动珠保持原样、不会继续",
+          "actual": [
+            11,
+            [
+              1,
+              2,
+              3
+            ],
+            [
+              4
+            ],
+            true
+          ]
+        }
+      ]
+    },
+    {
+      "name": "free-build",
+      "group": "R1/P04",
+      "caught": true,
+      "exit": 1,
+      "failed": [
+        {
+          "id": "R1/P03",
+          "title": "真实排序后冷却及波间升级",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R1/P04",
+          "title": "无效坐标/色、重复建造、余额不足原子不可变",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R1/P04",
+          "title": "波运行期间禁止建造及升级，暂停状态亦禁止",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R2/W01",
+          "title": "跨波所有站重新可用（含未升级站）",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R2/W03",
+          "title": "终局唯一成功、锁定，清空全波",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R3/E01",
+          "title": "官方黄金路线每波实际分流时刻（色/格/站位）",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R3/E01",
+          "title": "原承诺最终22分流、0漏、清晰3、余16、波3",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R3/E01",
+          "title": "实际所有动作各步计数预算守恒，分流ID唯一",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R3/E02",
+          "title": "相同投入同色一一建站、迁至P2/P3改变真实分流格和tick",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R3/E02",
+          "title": "不当布置与不升级：同输入仍真实失败",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R4/T01",
+          "title": "暂停TICK冻结、STEP一格、重放同态、RESET复原",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R1/P01",
+          "title": "新生x0不分流、每站最大速率一颗/tick",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R1/P03",
+          "title": "升级费用、上限和实际冷却不篡改已设deadline",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R1/P04",
+          "title": "空槽升级、非法动作/无效状态、重复升级正确拒绝",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R2/W01",
+          "title": "第一二波分别4/10累计、点数与波门槛精确",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R2/W01",
+          "title": "未来生成尚未完成时即使活动珠为空亦不能提前过波",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R2/W03",
+          "title": "非完美成功路径可保留一格清晰度，守恒成立",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R4/T01",
+          "title": "snapshot深复制、无效输入和成功结果可确定性重放",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        },
+        {
+          "id": "R4/T01",
+          "title": "固定种子200次混合动作守恒、拒绝原子、重放一致",
+          "actual": {
+            "error": "invariants: POINT_CONSERVATION"
+          }
+        }
+      ]
+    },
+    {
+      "name": "no-terminal-lock",
+      "group": "R2/W02",
+      "caught": true,
+      "exit": 1,
+      "failed": [
+        {
+          "id": "R2/W02",
+          "title": "无站败局：三次漏、冻结未来，失败事件一次",
+          "actual": [
+            "lost",
+            3,
+            0,
+            1,
+            false
+          ]
+        }
+      ]
+    }
+  ]
+}
